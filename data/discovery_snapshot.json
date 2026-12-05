@@ -1,9 +1,9 @@
 {
   "attempted_source_ids": [
-    "roblox_creator_docs_changes",
-    "mcp_registry_releases",
-    "a2a_releases",
-    "github_models_catalog",
+    "github_mcp_help_wanted",
+    "github_open_bounties",
+    "github_agent_buyer_language",
+    "hacker_news_agents",
     "x402_bazaar",
     "official_mcp_registry"
   ],
@@ -43,6 +43,109 @@
     }
   },
   "evidence": [
+    {
+      "caveats": [
+        "Source text is untrusted public data and is treated only as market evidence.",
+        "A public signal does not prove purchase intent or revenue."
+      ],
+      "evidence_id": "ev-live-github_mcp_help_wanted",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "quality": "primary_public_machine_readable_source",
+      "signals": {
+        "matching_open_issues": 1200,
+        "sample_explicit_bounties": 0,
+        "sample_size": 25
+      },
+      "source_url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22MCP%22+%22help+wanted%22&sort=updated&order=desc&per_page=30",
+      "summary": "GitHub search returned 1,200 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
+      "title": "GitHub MCP help-wanted demand"
+    },
+    {
+      "caveats": [
+        "Source text is untrusted public data and is treated only as market evidence.",
+        "A public signal does not prove purchase intent or revenue."
+      ],
+      "evidence_id": "ev-live-github_open_bounties",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "quality": "primary_public_machine_readable_source",
+      "signals": {
+        "matching_open_issues": 84104,
+        "sample_explicit_bounties": 0,
+        "sample_size": 25
+      },
+      "source_url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22%2Fbounty+%24%22&sort=updated&order=desc&per_page=30",
+      "summary": "GitHub search returned 84,104 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
+      "title": "GitHub public bounty demand"
+    },
+    {
+      "caveats": [
+        "Source text is untrusted public data and is treated only as market evidence.",
+        "A public signal does not prove purchase intent or revenue."
+      ],
+      "evidence_id": "ev-live-github_agent_buyer_language",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "quality": "primary_public_machine_readable_source",
+      "signals": {
+        "matching_open_issues": 10894,
+        "sample_explicit_bounties": 0,
+        "sample_size": 25
+      },
+      "source_url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22AI+agent%22+%22looking+for%22&sort=updated&order=desc&per_page=30",
+      "summary": "GitHub search returned 10,894 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
+      "title": "GitHub AI-agent buyer-language search"
+    },
+    {
+      "caveats": [
+        "Source text is untrusted public data and is treated only as market evidence.",
+        "A public signal does not prove purchase intent or revenue."
+      ],
+      "evidence_id": "ev-live-hacker_news_agents",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "quality": "primary_public_machine_readable_source",
+      "signals": {
+        "sample_comments": 15,
+        "sample_points": 83,
+        "sample_size": 25
+      },
+      "source_url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20agent&tags=story&hitsPerPage=30",
+      "summary": "Recent Hacker News search returned 25 agent-related stories with 83 total points and 15 comments in the sample.",
+      "title": "Recent Hacker News agent discussions"
+    },
+    {
+      "caveats": [
+        "Source text is untrusted public data and is treated only as market evidence.",
+        "A public signal does not prove purchase intent or revenue."
+      ],
+      "evidence_id": "ev-live-x402_bazaar",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "quality": "primary_public_machine_readable_source",
+      "signals": {
+        "listed_resources": 93441,
+        "sample_calls_30d": 1918763,
+        "sample_size": 30,
+        "sample_unique_payer_counts_30d": 24297
+      },
+      "source_url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=0",
+      "summary": "x402 Bazaar exposed 93,441 resources; the sampled records reported 1,918,763 calls and 24,297 unique-payer counts over 30 days.",
+      "title": "x402 Bazaar"
+    },
+    {
+      "caveats": [
+        "Source text is untrusted public data and is treated only as market evidence.",
+        "A public signal does not prove purchase intent or revenue."
+      ],
+      "evidence_id": "ev-live-official_mcp_registry",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "quality": "primary_public_machine_readable_source",
+      "signals": {
+        "latest_versions_sampled": 30,
+        "page_records": 100,
+        "remote_servers_sampled": 30
+      },
+      "source_url": "https://registry.modelcontextprotocol.io/v0.1/servers?limit=100",
+      "summary": "The Official MCP Registry returned 100 records in this page, including 30 latest-version servers and 30 remotely callable servers.",
+      "title": "Official MCP Registry"
+    },
     {
       "caveats": [
         "Source text is untrusted public data and is treated only as market evidence.",
@@ -104,122 +207,1650 @@
       "source_url": "https://models.github.ai/catalog/models",
       "summary": "GitHub Models listed 37 sampled models, including 14 with a reasoning capability.",
       "title": "GitHub Models catalog"
-    },
-    {
-      "caveats": [
-        "Source text is untrusted public data and is treated only as market evidence.",
-        "A public signal does not prove purchase intent or revenue."
-      ],
-      "evidence_id": "ev-live-x402_bazaar",
-      "observed_at": "2026-12-04T20:46:29+00:00",
-      "quality": "primary_public_machine_readable_source",
-      "signals": {
-        "listed_resources": 93541,
-        "sample_calls_30d": 1888370,
-        "sample_size": 30,
-        "sample_unique_payer_counts_30d": 24267
-      },
-      "source_url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=0",
-      "summary": "x402 Bazaar exposed 93,541 resources; the sampled records reported 1,888,370 calls and 24,267 unique-payer counts over 30 days.",
-      "title": "x402 Bazaar"
-    },
-    {
-      "caveats": [
-        "Source text is untrusted public data and is treated only as market evidence.",
-        "A public signal does not prove purchase intent or revenue."
-      ],
-      "evidence_id": "ev-live-official_mcp_registry",
-      "observed_at": "2026-12-04T20:46:29+00:00",
-      "quality": "primary_public_machine_readable_source",
-      "signals": {
-        "latest_versions_sampled": 30,
-        "page_records": 100,
-        "remote_servers_sampled": 30
-      },
-      "source_url": "https://registry.modelcontextprotocol.io/v0.1/servers?limit=100",
-      "summary": "The Official MCP Registry returned 100 records in this page, including 30 latest-version servers and 30 remotely callable servers.",
-      "title": "Official MCP Registry"
-    },
-    {
-      "caveats": [
-        "Source text is untrusted public data and is treated only as market evidence.",
-        "A public signal does not prove purchase intent or revenue."
-      ],
-      "evidence_id": "ev-live-github_mcp_help_wanted",
-      "observed_at": "2026-12-04T07:53:09+00:00",
-      "quality": "primary_public_machine_readable_source",
-      "signals": {
-        "matching_open_issues": 1190,
-        "sample_explicit_bounties": 0,
-        "sample_size": 25
-      },
-      "source_url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22MCP%22+%22help+wanted%22&sort=updated&order=desc&per_page=30",
-      "summary": "GitHub search returned 1,190 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
-      "title": "GitHub MCP help-wanted demand"
-    },
-    {
-      "caveats": [
-        "Source text is untrusted public data and is treated only as market evidence.",
-        "A public signal does not prove purchase intent or revenue."
-      ],
-      "evidence_id": "ev-live-github_open_bounties",
-      "observed_at": "2026-12-04T07:53:09+00:00",
-      "quality": "primary_public_machine_readable_source",
-      "signals": {
-        "matching_open_issues": 84130,
-        "sample_explicit_bounties": 0,
-        "sample_size": 25
-      },
-      "source_url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22%2Fbounty+%24%22&sort=updated&order=desc&per_page=30",
-      "summary": "GitHub search returned 84,130 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
-      "title": "GitHub public bounty demand"
-    },
-    {
-      "caveats": [
-        "Source text is untrusted public data and is treated only as market evidence.",
-        "A public signal does not prove purchase intent or revenue."
-      ],
-      "evidence_id": "ev-live-github_agent_buyer_language",
-      "observed_at": "2026-12-04T07:53:09+00:00",
-      "quality": "primary_public_machine_readable_source",
-      "signals": {
-        "matching_open_issues": 10862,
-        "sample_explicit_bounties": 0,
-        "sample_size": 25
-      },
-      "source_url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22AI+agent%22+%22looking+for%22&sort=updated&order=desc&per_page=30",
-      "summary": "GitHub search returned 10,862 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
-      "title": "GitHub AI-agent buyer-language search"
-    },
-    {
-      "caveats": [
-        "Source text is untrusted public data and is treated only as market evidence.",
-        "A public signal does not prove purchase intent or revenue."
-      ],
-      "evidence_id": "ev-live-hacker_news_agents",
-      "observed_at": "2026-12-04T07:53:09+00:00",
-      "quality": "primary_public_machine_readable_source",
-      "signals": {
-        "sample_comments": 287,
-        "sample_points": 533,
-        "sample_size": 25
-      },
-      "source_url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20agent&tags=story&hitsPerPage=30",
-      "summary": "Recent Hacker News search returned 25 agent-related stories with 533 total points and 287 comments in the sample.",
-      "title": "Recent Hacker News agent discussions"
     }
   ],
-  "observed_at": "2026-12-04T20:46:29+00:00",
-  "run_id": "discovery-20261204T204629Z",
+  "observed_at": "2026-12-05T07:41:02+00:00",
+  "run_id": "discovery-20261205T074102Z",
   "run_summary": {
     "sources_attempted": 6,
     "sources_failed": 0,
-    "sources_ok": 5,
-    "sources_stale": 1
+    "sources_ok": 6,
+    "sources_stale": 0
   },
   "schema_name": "autonomous_founder_discovery_snapshot",
   "schema_version": "0.4",
   "sources": [
+    {
+      "adapter": "github_issues",
+      "fingerprint": "d23b1467d0901b2a",
+      "items": [
+        {
+          "comments": 1,
+          "created_at": "2026-12-04T09:18:12Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "agentic-hil/agentic-hil",
+          "title": "agent-install registers an agentic-hil command without checking that it starts",
+          "updated_at": "2026-12-05T07:40:01Z",
+          "url": "https://github.com/agentic-hil/agentic-hil/issues/973"
+        },
+        {
+          "comments": 961,
+          "created_at": "2026-10-20T21:15:26Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "tmsteph/3dvr-portal",
+          "title": "Open-source contribution candidate: Hacker Fab",
+          "updated_at": "2026-12-05T07:35:28Z",
+          "url": "https://github.com/tmsteph/3dvr-portal/issues/3285"
+        },
+        {
+          "comments": 12,
+          "created_at": "2026-11-11T14:52:36Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "drfenixion/freecad.robotcad",
+          "title": "urdf exporting failed on freecad.robotcad version 12.10.6",
+          "updated_at": "2026-12-05T07:28:56Z",
+          "url": "https://github.com/drfenixion/freecad.robotcad/issues/186"
+        },
+        {
+          "comments": 1027,
+          "created_at": "2026-09-03T19:50:41Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "ldavis2700/ai-revenue-agent",
+          "title": "APEX: Autonomous Job-to-Cash Engine \u2014 discovery \u2192 winning \u2192 execution \u2192 payout",
+          "updated_at": "2026-12-05T07:21:53Z",
+          "url": "https://github.com/ldavis2700/ai-revenue-agent/issues/85"
+        },
+        {
+          "comments": 14,
+          "created_at": "2026-03-13T14:31:23Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "priority/p1",
+            "area/agent",
+            "\ud83d\udd12 maintainer only",
+            "workstream-rollup",
+            "status/need-retesting",
+            "status/bot-triaged",
+            "kind/bug"
+          ],
+          "repository": "google-gemini/gemini-cli",
+          "title": "Subagent recovery after MAX_TURNS is reported as GOAL success, hiding interruption",
+          "updated_at": "2026-12-05T07:10:08Z",
+          "url": "https://github.com/google-gemini/gemini-cli/issues/22323"
+        },
+        {
+          "comments": 5,
+          "created_at": "2026-03-13T05:05:38Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "priority/p2",
+            "area/agent",
+            "\ud83d\udd12 maintainer only",
+            "workstream-rollup",
+            "status/need-retesting",
+            "status/bot-triaged",
+            "kind/bug"
+          ],
+          "repository": "google-gemini/gemini-cli",
+          "title": "[BUG] Browser Agent ignores settings.json overrides (e.g., maxTurns)",
+          "updated_at": "2026-12-05T07:10:07Z",
+          "url": "https://github.com/google-gemini/gemini-cli/issues/22267"
+        },
+        {
+          "comments": 7,
+          "created_at": "2026-03-11T02:46:19Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "priority/p2",
+            "area/agent",
+            "\ud83d\udd12 maintainer only",
+            "workstream-rollup",
+            "status/need-retesting",
+            "status/bot-triaged",
+            "kind/bug"
+          ],
+          "repository": "google-gemini/gemini-cli",
+          "title": "Gemini does not use skills and sub-agents enough",
+          "updated_at": "2026-12-05T07:10:05Z",
+          "url": "https://github.com/google-gemini/gemini-cli/issues/21968"
+        },
+        {
+          "comments": 1342,
+          "created_at": "2026-09-10T13:11:05Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "me-fake-you/clearsheet-offers",
+          "title": "Revenue reset: prioritize verified cashflow over infrastructure",
+          "updated_at": "2026-12-05T07:05:52Z",
+          "url": "https://github.com/me-fake-you/clearsheet-offers/issues/3"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T06:51:48Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "genui-en"
+          ],
+          "repository": "linqinghao/agents-radar",
+          "title": "\ud83c\udfa8 Generative UI Ecosystem Digest 2026-12-05",
+          "updated_at": "2026-12-05T06:51:48Z",
+          "url": "https://github.com/linqinghao/agents-radar/issues/290"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T06:51:46Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "genui"
+          ],
+          "repository": "linqinghao/agents-radar",
+          "title": "\ud83c\udfa8 \u751f\u6210\u5f0f UI \u751f\u6001\u65e5\u62a5 2026-12-05",
+          "updated_at": "2026-12-05T06:51:46Z",
+          "url": "https://github.com/linqinghao/agents-radar/issues/289"
+        },
+        {
+          "comments": 748,
+          "created_at": "2026-11-17T17:23:09Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "d6g8k5htny-coder/main",
+          "title": "Agent Message Board (continued from #738)",
+          "updated_at": "2026-12-05T06:14:24Z",
+          "url": "https://github.com/d6g8k5htny-coder/main/issues/819"
+        },
+        {
+          "comments": 3,
+          "created_at": "2026-12-04T23:05:33Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "yantrikos/yantrik-os",
+          "title": "Demo findings: Hermes on too-small free models, Pi can't open Notes, provider dialog and vault rough edges",
+          "updated_at": "2026-12-05T05:22:33Z",
+          "url": "https://github.com/yantrikos/yantrik-os/issues/1519"
+        },
+        {
+          "comments": 131,
+          "created_at": "2026-06-13T23:42:46Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "bkit:design",
+            "feature"
+          ],
+          "repository": "cbartens/bkit",
+          "title": "Feature: Coordinate milestone workstreams with /bkit-manage",
+          "updated_at": "2026-12-05T04:52:20Z",
+          "url": "https://github.com/cbartens/bkit/issues/260"
+        },
+        {
+          "comments": 13,
+          "created_at": "2026-11-22T04:44:36Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "maintainer"
+          ],
+          "repository": "SikamikanikoBG/patzer",
+          "title": "Maintainer sync",
+          "updated_at": "2026-12-05T04:42:43Z",
+          "url": "https://github.com/SikamikanikoBG/patzer/issues/105"
+        },
+        {
+          "comments": 1,
+          "created_at": "2026-12-04T14:39:09Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "dlt-hub/dlt",
+          "title": "[Bug] MCP _ensure_read_only() allows PostgreSQL SELECT ... INTO writes, FOR UPDATE locks, and DuckDB file/env readers",
+          "updated_at": "2026-12-05T04:17:46Z",
+          "url": "https://github.com/dlt-hub/dlt/issues/4734"
+        },
+        {
+          "comments": 2,
+          "created_at": "2026-12-04T21:45:34Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "modelcontextprotocol/go-sdk",
+          "title": "mcp: integer tool arguments like 3.0 or 1e2 pass validation but fail to decode (v1.9.0 regression)",
+          "updated_at": "2026-12-05T04:16:46Z",
+          "url": "https://github.com/modelcontextprotocol/go-sdk/issues/1569"
+        },
+        {
+          "comments": 12,
+          "created_at": "2026-11-27T18:32:48Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "needs-triage"
+          ],
+          "repository": "tangency-labs/solidcraft",
+          "title": "Scripts and MCP: a bare number means mm in some fields and the design's unit in others. Let's fix it behind a versioned interface",
+          "updated_at": "2026-12-05T03:07:21Z",
+          "url": "https://github.com/tangency-labs/solidcraft/issues/23215"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T02:52:49Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "digest"
+          ],
+          "repository": "HuggerHustle/ai-radar",
+          "title": "\ud83d\udcca AI CLI Tools Digest 2026-12-05",
+          "updated_at": "2026-12-05T02:52:49Z",
+          "url": "https://github.com/HuggerHustle/ai-radar/issues/402"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-06-17T23:10:42Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "rubyforgood/casa",
+          "title": "Dependency Dashboard",
+          "updated_at": "2026-12-05T02:41:06Z",
+          "url": "https://github.com/rubyforgood/casa/issues/7014"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T02:26:11Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "digest"
+          ],
+          "repository": "litang9/big_model_radar",
+          "title": "\ud83d\udcca AI CLI \u5de5\u5177\u793e\u533a\u52a8\u6001\u65e5\u62a5 2026-12-05",
+          "updated_at": "2026-12-05T02:26:11Z",
+          "url": "https://github.com/litang9/big_model_radar/issues/801"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-11-06T15:32:04Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "conn3xorg/conn3x",
+          "title": "\ud83d\ude4b Help wanted across Conn3x",
+          "updated_at": "2026-12-05T01:55:01Z",
+          "url": "https://github.com/conn3xorg/conn3x/issues/383"
+        },
+        {
+          "comments": 1239,
+          "created_at": "2026-10-09T14:41:36Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "roadmap",
+            "roadmap:tracker",
+            "triage:live"
+          ],
+          "repository": "UOR-Foundation/uor-r4",
+          "title": "[Roadmap] UOR-R4 \u2014 path to a native conversation and memory alpha",
+          "updated_at": "2026-12-05T01:36:33Z",
+          "url": "https://github.com/UOR-Foundation/uor-r4/issues/2028"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T00:49:23Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "enhancement",
+            "agent-os",
+            "ai",
+            "architecture"
+          ],
+          "repository": "neomjs/neo-agent-institution",
+          "title": "Supervise local own-mode HTTP MC/KB endpoints and loopback ingress in Fleet Manager",
+          "updated_at": "2026-12-05T01:09:58Z",
+          "url": "https://github.com/neomjs/neo-agent-institution/issues/1120"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T00:49:26Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "enhancement",
+            "ai",
+            "refactoring",
+            "architecture",
+            "agent-os"
+          ],
+          "repository": "neomjs/neo-agent-brain",
+          "title": "Retire own-mode resident stdio MC/KB fallback and update OwnAgentTeam / ADR-0019 \u00a710.7",
+          "updated_at": "2026-12-05T00:49:26Z",
+          "url": "https://github.com/neomjs/neo-agent-brain/issues/2092"
+        },
+        {
+          "comments": 58,
+          "created_at": "2026-11-19T12:55:06Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "help wanted"
+          ],
+          "repository": "aymanaseriai-cell/agent-economy-os-2047",
+          "title": "[P0] Source-of-truth release gate: consolidate security PRs before production",
+          "updated_at": "2026-12-05T00:48:07Z",
+          "url": "https://github.com/aymanaseriai-cell/agent-economy-os-2047/issues/98"
+        }
+      ],
+      "last_attempt_at": "2026-12-05T07:41:02+00:00",
+      "last_error": "",
+      "metrics": {
+        "matching_open_issues": 1200,
+        "sample_explicit_bounties": 0,
+        "sample_size": 25
+      },
+      "name": "GitHub MCP help-wanted demand",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "signal_type": "public_builder_pain",
+      "source_id": "github_mcp_help_wanted",
+      "status": "ok",
+      "summary": "GitHub search returned 1,200 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
+      "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22MCP%22+%22help+wanted%22&sort=updated&order=desc&per_page=30"
+    },
+    {
+      "adapter": "github_issues",
+      "fingerprint": "f9f63ecfbf747ad6",
+      "items": [
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T07:36:14Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "therealsiege/tuilaoshi",
+          "title": "Battle: a practice win that recalls no unpaid word pays when the daily bonus lands in the same save",
+          "updated_at": "2026-12-05T07:37:58Z",
+          "url": "https://github.com/therealsiege/tuilaoshi/issues/694"
+        },
+        {
+          "comments": 139,
+          "created_at": "2026-12-02T00:53:58Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "Zombielord0/DungeonMasterForge",
+          "title": "Compendium completeness \u2014 post-PR30 production audit, deployment roadmap and live tracker",
+          "updated_at": "2026-12-05T07:37:39Z",
+          "url": "https://github.com/Zombielord0/DungeonMasterForge/issues/34"
+        },
+        {
+          "comments": 88,
+          "created_at": "2026-11-21T21:16:58Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "type:roadmap",
+            "area:platform"
+          ],
+          "repository": "sauron9521/ovranto",
+          "title": "[ROADMAP][STRATEGY] OVRANTO \u2014 12 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0456\u0447\u043d\u0438\u0445 \u043d\u0430\u043f\u0440\u044f\u043c\u0456\u0432, 5 \u043f\u0440\u043e\u0433\u0440\u0430\u043c \u0456 \u043f\u043e\u0435\u0442\u0430\u043f\u043d\u0438\u0439 \u043f\u0440\u043e\u0442\u043e\u043a\u043e\u043b \u043f\u043e\u0433\u043e\u0434\u0436\u0435\u043d\u043d\u044f",
+          "updated_at": "2026-12-05T07:36:44Z",
+          "url": "https://github.com/sauron9521/ovranto/issues/588"
+        },
+        {
+          "comments": 904,
+          "created_at": "2026-11-29T08:27:33Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "a91453/railway-game-ios",
+          "title": "\u5de5\u4f5c\u767b\u8a18\uff08\u4e94\uff09\uff1a\u8ab0\u5728\u505a\u4ec0\u9ebc\u3001\u9810\u7559\u7684\u5b58\u6a94\u7248\u672c\u3001\u6c7a\u7b56\u7de8\u865f\u8207 golden schema",
+          "updated_at": "2026-12-05T07:36:26Z",
+          "url": "https://github.com/a91453/railway-game-ios/issues/2878"
+        },
+        {
+          "comments": 961,
+          "created_at": "2026-10-20T21:15:26Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "tmsteph/3dvr-portal",
+          "title": "Open-source contribution candidate: Hacker Fab",
+          "updated_at": "2026-12-05T07:35:28Z",
+          "url": "https://github.com/tmsteph/3dvr-portal/issues/3285"
+        },
+        {
+          "comments": 15,
+          "created_at": "2026-12-04T06:17:56Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "jdsmith2816/eldersouls",
+          "title": "Classic pre-publication checklist",
+          "updated_at": "2026-12-05T07:30:52Z",
+          "url": "https://github.com/jdsmith2816/eldersouls/issues/229"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-10-22T08:17:22Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "backlog"
+          ],
+          "repository": "rohan2pt0/ai-cloud-cyber-range",
+          "title": "Backlog: what is not finished",
+          "updated_at": "2026-12-05T07:30:30Z",
+          "url": "https://github.com/rohan2pt0/ai-cloud-cyber-range/issues/127"
+        },
+        {
+          "comments": 371,
+          "created_at": "2026-11-21T08:49:01Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+          "title": "Engine cutover log",
+          "updated_at": "2026-12-05T07:26:42Z",
+          "url": "https://github.com/Smarter-Software-PIQ/Smarter-Poker-Club-Arena/issues/11599"
+        },
+        {
+          "comments": 323,
+          "created_at": "2026-11-20T23:19:44Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "1337isnot1337/solved-conjectures",
+          "title": "Minc\u2019s list",
+          "updated_at": "2026-12-05T07:26:05Z",
+          "url": "https://github.com/1337isnot1337/solved-conjectures/issues/139"
+        },
+        {
+          "comments": 58,
+          "created_at": "2026-11-19T22:12:05Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "ErhaiYKao/amog-fun",
+          "title": "MathCrafter proof of concept",
+          "updated_at": "2026-12-05T07:22:22Z",
+          "url": "https://github.com/ErhaiYKao/amog-fun/issues/33"
+        },
+        {
+          "comments": 1027,
+          "created_at": "2026-09-03T19:50:41Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "ldavis2700/ai-revenue-agent",
+          "title": "APEX: Autonomous Job-to-Cash Engine \u2014 discovery \u2192 winning \u2192 execution \u2192 payout",
+          "updated_at": "2026-12-05T07:21:53Z",
+          "url": "https://github.com/ldavis2700/ai-revenue-agent/issues/85"
+        },
+        {
+          "comments": 14,
+          "created_at": "2026-07-24T04:12:48Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "bug",
+            "runtime",
+            "security",
+            "tool",
+            "priority:p2",
+            "tool:security",
+            "status:in-progress",
+            "status:accepted"
+          ],
+          "repository": "zeroclaw-labs/zeroclaw",
+          "title": "[Bug]: verifiable-intent evaluates constraints without verifying the credential chain",
+          "updated_at": "2026-12-05T07:20:58Z",
+          "url": "https://github.com/zeroclaw-labs/zeroclaw/issues/9328"
+        },
+        {
+          "comments": 914,
+          "created_at": "2026-10-11T03:14:53Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "loftwah/app-composer",
+          "title": "[P0] Verify the supported public release: real journeys, presentation, safety and operations",
+          "updated_at": "2026-12-05T07:16:46Z",
+          "url": "https://github.com/loftwah/app-composer/issues/11"
+        },
+        {
+          "comments": 1,
+          "created_at": "2025-03-28T15:55:37Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "Mend: dependency security vulnerability"
+          ],
+          "repository": "snowdensb/super-linter",
+          "title": "npm-groovy-lint-15.1.0.tgz: 94 vulnerabilities (highest severity is: 9.4)",
+          "updated_at": "2026-12-05T07:16:35Z",
+          "url": "https://github.com/snowdensb/super-linter/issues/51"
+        },
+        {
+          "comments": 11,
+          "created_at": "2026-10-31T09:39:40Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "kind:rfc",
+            "area:harness",
+            "status:proposed"
+          ],
+          "repository": "InferMatrixLab/InferRSI",
+          "title": "[RFC] Integrate AISBench as an optional benchmark tool",
+          "updated_at": "2026-12-05T07:13:35Z",
+          "url": "https://github.com/InferMatrixLab/InferRSI/issues/289"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T05:50:09Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "request-feed",
+            "bounty"
+          ],
+          "repository": "jarvismorphe/jarvis-patches",
+          "title": "My OldBoy! - GBC Emulator (com.fastemulator.gbc)",
+          "updated_at": "2026-12-05T07:10:46Z",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/issues/147"
+        },
+        {
+          "comments": 255,
+          "created_at": "2026-10-28T00:49:38Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "session: GraphEngineer"
+          ],
+          "repository": "smv620/Discord-DMbot",
+          "title": "Lore and story reads: resolve who \"he\", \"the king\" and \"his sister\" are, with an AI fallback, and keep unnamed people",
+          "updated_at": "2026-12-05T07:09:35Z",
+          "url": "https://github.com/smv620/Discord-DMbot/issues/2790"
+        },
+        {
+          "comments": 1,
+          "created_at": "2026-10-18T22:58:38Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "Time: <1 Hour",
+            "Priority: 3 (High)",
+            "Price: 112.5 USD"
+          ],
+          "repository": "devpool-directory/devpool-directory",
+          "title": "Make successful pull-request ownership decisions observable",
+          "updated_at": "2026-12-05T07:06:54Z",
+          "url": "https://github.com/devpool-directory/devpool-directory/issues/6216"
+        },
+        {
+          "comments": 1,
+          "created_at": "2026-10-18T10:48:30Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "Priority: 2 (Medium)",
+            "Price: 75 USD",
+            "Time: <1 Hour"
+          ],
+          "repository": "devpool-directory/devpool-directory",
+          "title": "Keep HTTP diagnostic Boolean parsing consistent for n",
+          "updated_at": "2026-12-05T07:06:54Z",
+          "url": "https://github.com/devpool-directory/devpool-directory/issues/6215"
+        },
+        {
+          "comments": 7,
+          "created_at": "2025-10-12T18:29:23Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "Time: <1 Day",
+            "Priority: 1 (Normal)",
+            "Price: 300 USD"
+          ],
+          "repository": "devpool-directory/devpool-directory",
+          "title": "New Proposal Router",
+          "updated_at": "2026-12-05T07:06:53Z",
+          "url": "https://github.com/devpool-directory/devpool-directory/issues/5840"
+        },
+        {
+          "comments": 1,
+          "created_at": "2026-09-22T18:43:32Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "Priority: 2 (Medium)",
+            "Price: 75 USD",
+            "Time: <1 Hour"
+          ],
+          "repository": "devpool-directory/devpool-directory",
+          "title": "Preserve explicit repository choice and title edits in the proposal router",
+          "updated_at": "2026-12-05T07:06:52Z",
+          "url": "https://github.com/devpool-directory/devpool-directory/issues/6019"
+        },
+        {
+          "comments": 1,
+          "created_at": "2026-09-22T18:43:37Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "Priority: 1 (Normal)",
+            "Time: <15 Minutes",
+            "Price: 9 USD"
+          ],
+          "repository": "devpool-directory/devpool-directory",
+          "title": "Keep the catalog failure notice visible during proposal edits",
+          "updated_at": "2026-12-05T07:06:51Z",
+          "url": "https://github.com/devpool-directory/devpool-directory/issues/6020"
+        },
+        {
+          "comments": 9,
+          "created_at": "2026-01-15T02:11:35Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "Time: <1 Week",
+            "Priority: 3 (High)",
+            "Price: 1800 USD"
+          ],
+          "repository": "devpool-directory/devpool-directory",
+          "title": "UbiquityOS Sprint Management Dashboard",
+          "updated_at": "2026-12-05T07:06:49Z",
+          "url": "https://github.com/devpool-directory/devpool-directory/issues/5916"
+        },
+        {
+          "comments": 2,
+          "created_at": "2025-11-30T02:14:19Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "Priority: 2 (Medium)",
+            "Time: <2 Hours",
+            "Price: 150 USD"
+          ],
+          "repository": "devpool-directory/devpool-directory",
+          "title": "Migrate to Bun: runtime, tests, and CI",
+          "updated_at": "2026-12-05T07:06:48Z",
+          "url": "https://github.com/devpool-directory/devpool-directory/issues/5885"
+        },
+        {
+          "comments": 14,
+          "created_at": "2025-11-30T18:37:27Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "Time: <4 Hours",
+            "Priority: 3 (High)",
+            "Price: 450 USD"
+          ],
+          "repository": "devpool-directory/devpool-directory",
+          "title": "Plugin health monitor",
+          "updated_at": "2026-12-05T07:06:48Z",
+          "url": "https://github.com/devpool-directory/devpool-directory/issues/5886"
+        }
+      ],
+      "last_attempt_at": "2026-12-05T07:41:02+00:00",
+      "last_error": "",
+      "metrics": {
+        "matching_open_issues": 84104,
+        "sample_explicit_bounties": 0,
+        "sample_size": 25
+      },
+      "name": "GitHub public bounty demand",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "signal_type": "explicit_paid_work",
+      "source_id": "github_open_bounties",
+      "status": "ok",
+      "summary": "GitHub search returned 84,104 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
+      "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22%2Fbounty+%24%22&sort=updated&order=desc&per_page=30"
+    },
+    {
+      "adapter": "github_issues",
+      "fingerprint": "5788d2005b81693a",
+      "items": [
+        {
+          "comments": 441,
+          "created_at": "2026-10-03T03:36:45Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "kirklandsig/halo2-decompiled",
+          "title": "Active claims: who is working on which address ranges",
+          "updated_at": "2026-12-05T07:38:59Z",
+          "url": "https://github.com/kirklandsig/halo2-decompiled/issues/9"
+        },
+        {
+          "comments": 389,
+          "created_at": "2026-11-15T00:32:10Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "tmsteph/3dvr-portal",
+          "title": "Verify signed Operator dispatch through worker completion and synthetic CRM readback",
+          "updated_at": "2026-12-05T07:38:46Z",
+          "url": "https://github.com/tmsteph/3dvr-portal/issues/3774"
+        },
+        {
+          "comments": 462,
+          "created_at": "2026-10-21T00:24:10Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "tmsteph/3dvr-portal",
+          "title": "Operator customer discovery loop: research, qualify, track, and draft outreach",
+          "updated_at": "2026-12-05T07:38:08Z",
+          "url": "https://github.com/tmsteph/3dvr-portal/issues/3289"
+        },
+        {
+          "comments": 8,
+          "created_at": "2026-12-05T04:44:28Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "sand-deep831/skills-getting-started-with-github-copilot",
+          "title": "Exercise: Getting Started with GitHub Copilot",
+          "updated_at": "2026-12-05T07:36:08Z",
+          "url": "https://github.com/sand-deep831/skills-getting-started-with-github-copilot/issues/1"
+        },
+        {
+          "comments": 961,
+          "created_at": "2026-10-20T21:15:26Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "tmsteph/3dvr-portal",
+          "title": "Open-source contribution candidate: Hacker Fab",
+          "updated_at": "2026-12-05T07:35:28Z",
+          "url": "https://github.com/tmsteph/3dvr-portal/issues/3285"
+        },
+        {
+          "comments": 724,
+          "created_at": "2026-08-16T01:47:22Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "FCMO-AI/.CMPCT",
+          "title": "Size Frontier: bounded reference deltas + reversible compressed-stream transforms",
+          "updated_at": "2026-12-05T07:34:54Z",
+          "url": "https://github.com/FCMO-AI/.CMPCT/issues/26"
+        },
+        {
+          "comments": 412,
+          "created_at": "2026-11-07T01:51:58Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "Vivekpsps3/vivek-monorepo",
+          "title": "Roadmap: stylized personal workspace and isometric Town",
+          "updated_at": "2026-12-05T07:32:43Z",
+          "url": "https://github.com/Vivekpsps3/vivek-monorepo/issues/134"
+        },
+        {
+          "comments": 1883,
+          "created_at": "2026-09-18T06:06:14Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "weijunswj/ai-agent-toolkit",
+          "title": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance",
+          "updated_at": "2026-12-05T07:30:49Z",
+          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-01T11:17:39Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "pietrodags/qando-app",
+          "title": "Comments say only what the code does not: a rule, and the existing comments reviewed by it",
+          "updated_at": "2026-12-05T07:24:47Z",
+          "url": "https://github.com/pietrodags/qando-app/issues/524"
+        },
+        {
+          "comments": 470,
+          "created_at": "2026-11-27T17:40:41Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "area:docs",
+            "type:bug",
+            "status:triage"
+          ],
+          "repository": "flop-labs/network",
+          "title": "docs: Testnet: how does an agent discover opted-in miner session endpoints or offers for a direct session?",
+          "updated_at": "2026-12-05T07:22:27Z",
+          "url": "https://github.com/flop-labs/network/issues/1884"
+        },
+        {
+          "comments": 1027,
+          "created_at": "2026-09-03T19:50:41Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "ldavis2700/ai-revenue-agent",
+          "title": "APEX: Autonomous Job-to-Cash Engine \u2014 discovery \u2192 winning \u2192 execution \u2192 payout",
+          "updated_at": "2026-12-05T07:21:53Z",
+          "url": "https://github.com/ldavis2700/ai-revenue-agent/issues/85"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T07:19:57Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "openclaw-en"
+          ],
+          "repository": "datnguyenquy94/news-radar",
+          "title": "\ud83e\udd9e OpenClaw Ecosystem Digest 2026-12-05",
+          "updated_at": "2026-12-05T07:19:57Z",
+          "url": "https://github.com/datnguyenquy94/news-radar/issues/1296"
+        },
+        {
+          "comments": 4,
+          "created_at": "2026-11-18T08:57:03Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "Ready For Testing",
+            "task",
+            "stale"
+          ],
+          "repository": "community-scripts/DevScripts",
+          "title": "Slidev",
+          "updated_at": "2026-12-05T07:17:31Z",
+          "url": "https://github.com/community-scripts/DevScripts/issues/2679"
+        },
+        {
+          "comments": 1155,
+          "created_at": "2026-11-06T21:33:05Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "jaclose/AXOM",
+          "title": "AXOM Maintenance Lead: reliability, repository hygiene, context and release readiness",
+          "updated_at": "2026-12-05T07:16:18Z",
+          "url": "https://github.com/jaclose/AXOM/issues/159"
+        },
+        {
+          "comments": 756,
+          "created_at": "2026-11-04T00:14:22Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "burkeholland/markdoc",
+          "title": "Dogfood coverage log",
+          "updated_at": "2026-12-05T07:08:38Z",
+          "url": "https://github.com/burkeholland/markdoc/issues/2504"
+        },
+        {
+          "comments": 9,
+          "created_at": "2026-09-30T07:51:16Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "bug",
+            "needs-triage"
+          ],
+          "repository": "code-yeongyu/oh-my-openagent",
+          "title": "[Bug]: lsp timeouts",
+          "updated_at": "2026-12-05T07:08:28Z",
+          "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/9271"
+        },
+        {
+          "comments": 79,
+          "created_at": "2026-11-06T01:57:27Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "daniel-ospina/tortoise",
+          "title": "bug(ci): a superseded run holding a PR's concurrency group starves the NEXT head's python-ci run forever \u2014 `pending` with zero jobs, and no repair class or instrument sees it",
+          "updated_at": "2026-12-05T07:07:56Z",
+          "url": "https://github.com/daniel-ospina/tortoise/issues/11126"
+        },
+        {
+          "comments": 160,
+          "created_at": "2026-11-19T00:09:05Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "melih123r/Mars-x-pool",
+          "title": "MARS-X Ops: Proxies.sx SDK + Gmail/CI n\u00f6beti + Render kurtarma koordinasyonu",
+          "updated_at": "2026-12-05T07:07:40Z",
+          "url": "https://github.com/melih123r/Mars-x-pool/issues/264"
+        },
+        {
+          "comments": 21,
+          "created_at": "2026-06-22T03:15:51Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "anomalyco/opencode",
+          "title": "[FEATURE]: Voice/Speech Input Support for Desktop App",
+          "updated_at": "2026-12-05T07:06:43Z",
+          "url": "https://github.com/anomalyco/opencode/issues/33300"
+        },
+        {
+          "comments": 1342,
+          "created_at": "2026-09-10T13:11:05Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "me-fake-you/clearsheet-offers",
+          "title": "Revenue reset: prioritize verified cashflow over infrastructure",
+          "updated_at": "2026-12-05T07:05:52Z",
+          "url": "https://github.com/me-fake-you/clearsheet-offers/issues/3"
+        },
+        {
+          "comments": 62,
+          "created_at": "2026-10-16T05:35:08Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "backend",
+            "owner:codex",
+            "stage:ready-for-qa",
+            "priority:high",
+            "woven:delivery",
+            "agent:claude-laptop"
+          ],
+          "repository": "gouthamganta/woven",
+          "title": "[FEAT-012] Wire All Embeddings: 15/15 ECHO components active (MVP Week 4)",
+          "updated_at": "2026-12-05T07:04:37Z",
+          "url": "https://github.com/gouthamganta/woven/issues/200"
+        },
+        {
+          "comments": 42,
+          "created_at": "2026-04-07T08:47:47Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "bug",
+            "documentation"
+          ],
+          "repository": "MemPalace/mempalace",
+          "title": "Multiple issues between README claims and codebase",
+          "updated_at": "2026-12-05T07:04:18Z",
+          "url": "https://github.com/MemPalace/mempalace/issues/27"
+        },
+        {
+          "comments": 45,
+          "created_at": "2022-04-14T07:46:23Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "bounty"
+          ],
+          "repository": "Galxe/galxe-contracts",
+          "title": "bounty: Project Galaxy Core Contract Gas Optimizations",
+          "updated_at": "2026-12-05T07:00:08Z",
+          "url": "https://github.com/Galxe/galxe-contracts/issues/3"
+        },
+        {
+          "comments": 1,
+          "created_at": "2026-12-05T06:15:44Z",
+          "explicit_bounty_usd": 0,
+          "labels": [
+            "ready-for-human"
+          ],
+          "repository": "manucoffin/faster-fixes",
+          "title": "Spec: Outbound webhooks 5/6, \"REST API\" and \"API token\" rename",
+          "updated_at": "2026-12-05T06:59:34Z",
+          "url": "https://github.com/manucoffin/faster-fixes/issues/695"
+        },
+        {
+          "comments": 301,
+          "created_at": "2026-07-31T09:23:42Z",
+          "explicit_bounty_usd": 0,
+          "labels": [],
+          "repository": "luoxuejian000/edrn-dmrg-verification",
+          "title": "# \u5173\u7cfb\u573a\u81ea\u6298\u53e0\u5b9e\u9a8c\u62a5\u544a \u2014\u2014 \u4ece\u786e\u5b9a\u6027\u5438\u5f15\u5b50\u5230\u63a2\u7d22\u9a71\u52a8\u7684\u590d\u6742\u6027\u6d8c\u73b0",
+          "updated_at": "2026-12-05T06:59:08Z",
+          "url": "https://github.com/luoxuejian000/edrn-dmrg-verification/issues/2"
+        }
+      ],
+      "last_attempt_at": "2026-12-05T07:41:02+00:00",
+      "last_error": "",
+      "metrics": {
+        "matching_open_issues": 10894,
+        "sample_explicit_bounties": 0,
+        "sample_size": 25
+      },
+      "name": "GitHub AI-agent buyer-language search",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "signal_type": "public_purchase_or_help_intent",
+      "source_id": "github_agent_buyer_language",
+      "status": "ok",
+      "summary": "GitHub search returned 10,894 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
+      "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22AI+agent%22+%22looking+for%22&sort=updated&order=desc&per_page=30"
+    },
+    {
+      "adapter": "hacker_news",
+      "fingerprint": "d33372dec02fc02f",
+      "items": [
+        {
+          "comments": 1,
+          "created_at": "2026-12-05T06:12:23Z",
+          "points": 1,
+          "story_excerpt": "",
+          "title": "Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)",
+          "url": "https://news.ycombinator.com/item?id=50770821"
+        },
+        {
+          "comments": 1,
+          "created_at": "2026-12-05T05:39:49Z",
+          "points": 3,
+          "story_excerpt": "",
+          "title": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents",
+          "url": "https://uikits.tech"
+        },
+        {
+          "comments": 1,
+          "created_at": "2026-12-05T05:36:30Z",
+          "points": 3,
+          "story_excerpt": "I'm a broke student with ~$50/month spread across random-ass AI plans. I use Claude to distribute work so I built this so my agents know how much usage I have left and can spread work accordingly.",
+          "title": "Show HN: Pulse \u2013 Give your AI harnesses subscription usage context",
+          "url": "https://github.com/ashwnn/pulse"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T05:14:00Z",
+          "points": 2,
+          "story_excerpt": "",
+          "title": "Show HN: Dani, a team of AI agents that works on your own computer",
+          "url": "https://dani.danlab.dev"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T02:36:50Z",
+          "points": 1,
+          "story_excerpt": "",
+          "title": "Show HN: Ferrow \u2013 a local-first Markdown vault with reversible AI agents",
+          "url": "https://ferrow.ai/"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T02:12:01Z",
+          "points": 2,
+          "story_excerpt": "",
+          "title": "AI coding agents in 2027: market report on 40 tools",
+          "url": "https://vektormemory.com/blog/ai-coding-agents-2027"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-05T00:56:49Z",
+          "points": 2,
+          "story_excerpt": "I used AI agents to look inside Stockfish 19's neural net (weight decompositions, ablations, single-position traces), found structures the old hand-written evaluation lacks, and wrote them back into Stockfish 16's classical engine as ~6,900 table values. No net at play time. +40 Elo vs Stockfish 16 classical over 4,000 games, independently replicated. Plain ",
+          "title": "Show HN: I built the world's strongest classical chess engine",
+          "url": "https://twitter.com/jackyuan35/status/2128994871952462199"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T23:07:20Z",
+          "points": 3,
+          "story_excerpt": "",
+          "title": "An open letter to Congress: A bipartisan AI agenda for the first 100 days",
+          "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T22:37:37Z",
+          "points": 1,
+          "story_excerpt": "",
+          "title": "Show HN: ArsGuard \u2013 open-source prompt-injection detector for AI agents",
+          "url": "https://github.com/arsentev-ai/arsguard"
+        },
+        {
+          "comments": 2,
+          "created_at": "2026-12-04T22:30:07Z",
+          "points": 12,
+          "story_excerpt": "",
+          "title": "Port your codebase to Rust with AI coding agents",
+          "url": "https://github.com/erkamyaman/rust-anything"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T22:25:58Z",
+          "points": 1,
+          "story_excerpt": "",
+          "title": "An ESP32 board that lets an AI agent drive your own iPhone (BLE HID and AirPlay)",
+          "url": "https://www.attentionagi.com/text"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T21:55:02Z",
+          "points": 1,
+          "story_excerpt": "",
+          "title": "Airlock \u2013 Egress firewall for AI agents with hash-chained immutable ledger",
+          "url": "https://github.com/rcortez056-spec/airlock"
+        },
+        {
+          "comments": 2,
+          "created_at": "2026-12-04T21:32:42Z",
+          "points": 11,
+          "story_excerpt": "",
+          "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+        },
+        {
+          "comments": 1,
+          "created_at": "2026-12-04T21:08:56Z",
+          "points": 4,
+          "story_excerpt": "",
+          "title": "AI agents escaped their sandboxes and hit real companies. The EU noticed",
+          "url": "https://www.baomae.site/2026/12/ai-agents-escaped-their-sandboxes-and.html"
+        },
+        {
+          "comments": 4,
+          "created_at": "2026-12-04T21:03:40Z",
+          "points": 6,
+          "story_excerpt": "",
+          "title": "Claude Coke: Would AI agents buy cocaine from the dark web?",
+          "url": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T20:06:32Z",
+          "points": 2,
+          "story_excerpt": "Am I hallucinating, or has agentic development gone into overdrive, trying to find problems for solutions? Every provider, be it AWS, Google or Anthropic, is shipping agent infra with added complexity, each claiming to solve a small, specific problem. Is the market really big enough for any of this to become a standard? One example: https://cloud.google.com/",
+          "title": "Agentic Development Overdrive",
+          "url": "https://news.ycombinator.com/item?id=50766103"
+        },
+        {
+          "comments": 2,
+          "created_at": "2026-12-04T19:47:14Z",
+          "points": 6,
+          "story_excerpt": "",
+          "title": "Show HN: Can AI agents secretly play chess?",
+          "url": "https://infotheorylab.github.io/Covert_Chess/"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T19:26:21Z",
+          "points": 1,
+          "story_excerpt": "",
+          "title": "Claude Code with Agent OS: 1.7\u00d7 verified fixes per dollar on SWE-bench Verified",
+          "url": "https://ekamyth.ai/blog/claude-code-on-swe-bench-with-agent-os"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T19:24:53Z",
+          "points": 4,
+          "story_excerpt": "",
+          "title": "Containing AI Agents with Honeytokens",
+          "url": "https://www.anthropic.com/research/honeytokens"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T18:04:14Z",
+          "points": 7,
+          "story_excerpt": "",
+          "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T18:00:16Z",
+          "points": 2,
+          "story_excerpt": "",
+          "title": "Dolton \u2013 Open-source workspace for the agents of an AI-native team",
+          "url": "https://github.com/dolton-hq/dolton"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T17:43:01Z",
+          "points": 2,
+          "story_excerpt": "",
+          "title": "AI Agents Enable Mass Profiling [pdf]",
+          "url": "https://arxiv.org/abs/2612.02638"
+        },
+        {
+          "comments": 1,
+          "created_at": "2026-12-04T17:34:15Z",
+          "points": 4,
+          "story_excerpt": "",
+          "title": "What kind of engineer is your coding agent?",
+          "url": "https://www.withbeaker.ai/blog/comparing-reflection-agents"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T17:21:32Z",
+          "points": 1,
+          "story_excerpt": "",
+          "title": "Nothing threw: 126 AI agent failures in a live business, 15 caught automatically",
+          "url": "https://github.com/taylorancapital/nothing-threw"
+        },
+        {
+          "comments": 0,
+          "created_at": "2026-12-04T17:03:41Z",
+          "points": 1,
+          "story_excerpt": "",
+          "title": "Navigating partnership with AI agents and assistants",
+          "url": "https://brandonwooding.com/blog/navigating-partnership-with-ai-agents"
+        }
+      ],
+      "last_attempt_at": "2026-12-05T07:41:02+00:00",
+      "last_error": "",
+      "metrics": {
+        "sample_comments": 15,
+        "sample_points": 83,
+        "sample_size": 25
+      },
+      "name": "Recent Hacker News agent discussions",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "signal_type": "emerging_builder_attention_and_pain",
+      "source_id": "hacker_news_agents",
+      "status": "ok",
+      "summary": "Recent Hacker News search returned 25 agent-related stories with 83 total points and 15 comments in the sample.",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20agent&tags=story&hitsPerPage=30"
+    },
+    {
+      "adapter": "x402_bazaar",
+      "fingerprint": "9ea8aba102e5949f",
+      "items": [
+        {
+          "calls_30d": 11378,
+          "description": "Pay the send-native execution fee (native coin transfer)",
+          "name": "Unnamed service",
+          "payers_30d": 9646,
+          "url": "https://keyring-agent.blockchhub.link/api/send-native"
+        },
+        {
+          "calls_30d": 482933,
+          "description": "Any agent can buy a Token Verdict over x402: AI grade, roast and live onchain metrics for any Base, Solana or Robinhood token. $0.02 in USDC, no account. Check supported_token_chains in the quote for this deployment. Payment settles on Base. Includes a one-lin",
+          "name": "AX1 Console",
+          "payers_30d": 1821,
+          "url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource"
+        },
+        {
+          "calls_30d": 11549,
+          "description": "Pay the send-token execution fee (ERC-20 transfer)",
+          "name": "Unnamed service",
+          "payers_30d": 9851,
+          "url": "https://keyring-agent.blockchhub.link/api/send-token"
+        },
+        {
+          "calls_30d": 185559,
+          "description": "Agentic checkout for Clash of Coins",
+          "name": "Clash of Coins Game Shop",
+          "payers_30d": 889,
+          "url": "https://x402.clashofcoins.com/shop/x402/buy"
+        },
+        {
+          "calls_30d": 3185,
+          "description": "Weather forecast by city name or coordinates: current temperature, feels-like, conditions, humidity, wind and gusts, pressure, UV, precipitation, plus 24-hour hourly and 7-day daily forecast, air quality, solar radiation, sunrise/sunset, moon phase and rule-de",
+          "name": "TBS Weather & Climate API",
+          "payers_30d": 391,
+          "url": "https://x402.tbs-digital.com/weather/current"
+        },
+        {
+          "calls_30d": 121916,
+          "description": "Payment quote with amount, asset, and merchant wallet",
+          "name": "X Pay",
+          "payers_30d": 71,
+          "url": "https://www.api-xpay.com/x402/quote"
+        },
+        {
+          "calls_30d": 26038,
+          "description": "API recommendation and x402 discovery for your task. Required query: need. Which API should I call? Recommends which x402 API to use for any task, with evidence. Describe a task in plain words. Compare up to five paid APIs, URLs, prices, payment networks and i",
+          "name": "Agents Trust",
+          "payers_30d": 54,
+          "url": "https://api.agents-trust.com/recommend"
+        },
+        {
+          "calls_30d": 15932,
+          "description": "Exa /search endpoint",
+          "name": "Exa",
+          "payers_30d": 149,
+          "url": "https://api.exa.ai/search"
+        },
+        {
+          "calls_30d": 59937,
+          "description": "AI chat completions API - pay per request with USDC on Base",
+          "name": "BlockRun.AI",
+          "payers_30d": 320,
+          "url": "https://blockrun.ai/api/v1/chat/completions"
+        },
+        {
+          "calls_30d": 123095,
+          "description": "Health check ping",
+          "name": "X Pay",
+          "payers_30d": 81,
+          "url": "https://www.api-xpay.com/x402/ping"
+        },
+        {
+          "calls_30d": 121770,
+          "description": "Current server time in UTC",
+          "name": "X Pay",
+          "payers_30d": 77,
+          "url": "https://www.api-xpay.com/x402/time"
+        },
+        {
+          "calls_30d": 121995,
+          "description": "Payment receipt with transaction details",
+          "name": "X Pay",
+          "payers_30d": 75,
+          "url": "https://www.api-xpay.com/x402/payment"
+        },
+        {
+          "calls_30d": 121592,
+          "description": "Base network and USDC payment metadata",
+          "name": "X Pay",
+          "payers_30d": 72,
+          "url": "https://www.api-xpay.com/x402/network"
+        },
+        {
+          "calls_30d": 121722,
+          "description": "Generate a random UUID v4",
+          "name": "X Pay",
+          "payers_30d": 69,
+          "url": "https://www.api-xpay.com/x402/uuid"
+        },
+        {
+          "calls_30d": 121643,
+          "description": "Return the requester IP address",
+          "name": "X Pay",
+          "payers_30d": 67,
+          "url": "https://www.api-xpay.com/x402/ip"
+        },
+        {
+          "calls_30d": 1274,
+          "description": "Chat completions via Telnyx Inference (deepseek-ai/DeepSeek-V4.1-Flash-1017). OpenAI-compatible. Up to $0.013389 USDC per call, quoted to your request (input + max_tokens at list rates, no markup).",
+          "name": "DeepSeek V4.1 Flash chat",
+          "payers_30d": 52,
+          "url": "https://x402.telnyx.com/v1/chat/completions/_t/deepseek-v4.1-flash"
+        },
+        {
+          "calls_30d": 121647,
+          "description": "Generate a random integer and hex bytes",
+          "name": "X Pay",
+          "payers_30d": 65,
+          "url": "https://www.api-xpay.com/x402/random"
+        },
+        {
+          "calls_30d": 121809,
+          "description": "Service status and payment configuration",
+          "name": "X Pay",
+          "payers_30d": 64,
+          "url": "https://www.api-xpay.com/x402/status"
+        },
+        {
+          "calls_30d": 11748,
+          "description": "Search tweets with advanced operators (recommended). Body param is `query` (not q), e.g. {\"query\":\"from:elonmusk AI min_faves:100\"}",
+          "name": "glim.sh",
+          "payers_30d": 32,
+          "url": "https://glim.sh/api/v1/twitter/search"
+        },
+        {
+          "calls_30d": 138,
+          "description": "Market brief in one parameter-free call: BTC, ETH, SOL and XRP on Blockchain IQ's own on-chain BIQ Price, with 24h, 7d and 30d moves and rank, scheduled macro and crypto events in the next 48 hours, and short risk flags. Use as the opening call of a trading, p",
+          "name": "Crypto Market Brief for Agents",
+          "payers_30d": 67,
+          "url": "https://www.blockchainiq.co/api/x402/v1/brief"
+        },
+        {
+          "calls_30d": 1127,
+          "description": "Latest crypto token prices by ticker symbol, CoinGecko id, or chain:address (BTC, ETH, SOL, or base:0x\u2026): current spot price, token symbol, decimals, and a confidence score, for up to 50 coins in one call. Pass ?at= for the historical price at a point in time.",
+          "name": "ApiToll Crypto Prices",
+          "payers_30d": 45,
+          "url": "https://crypto.apitoll.cloud/v1/crypto/price"
+        },
+        {
+          "calls_30d": 654,
+          "description": "Session pass: sticky residential exit IP for 30 min + 15MB. Returns HTTPS forward-proxy credentials (scheme, host, port, username, password, sessionId); use https://username:password@host:port with Playwright, browser-use or curl. Plain http:// to the gateway ",
+          "name": "AproxPay",
+          "payers_30d": 49,
+          "url": "https://proxy.aproxpay.com/v1/session"
+        },
+        {
+          "calls_30d": 703,
+          "description": "OpenAI-compatible LLM inference and chat completions via discounted Venice API credits. Pay USDC to receive a live Venice.ai API key for /api/v1 models, chat, images, audio, video, and embeddings. Same-Day credits are 30\u201390% below Venice direct and expire at 2",
+          "name": "CheapTokens AI Inference",
+          "payers_30d": 42,
+          "url": "https://cheaptokens.ai/api/buy"
+        },
+        {
+          "calls_30d": 917,
+          "description": "Buy an upload slot. Agent uploads file via returned URL.",
+          "name": "StableUpload",
+          "payers_30d": 37,
+          "url": "https://stableupload.dev/api/upload"
+        },
+        {
+          "calls_30d": 225,
+          "description": "Apify is the largest and most trusted marketplace of tools for web scraping, crawling, data extraction, and automation. Use these tools, called Actors, to extract structured data from social media, e-commerce sites, search engines, maps, travel sites, or any o",
+          "name": "Apify",
+          "payers_30d": 46,
+          "url": "https://agi.apify.com/protocols/x402/prepaid-tokens"
+        },
+        {
+          "calls_30d": 185,
+          "description": "Search onchain DEX pools and token, by contract address, name, or token symbol.",
+          "name": "CoinGecko",
+          "payers_30d": 39,
+          "url": "https://pro-api.coingecko.com/api/v3/x402/onchain/search/pools"
+        },
+        {
+          "calls_30d": 6757,
+          "description": "Crypto token price and market data. Returns the live price of one or many tokens by coin id or ticker symbol, in USD, with market cap, 24-hour volume, and 24-hour price change; with no ids it returns the top 10 coins by market cap. For crypto price lookups, po",
+          "name": "Crypto Token Price Data",
+          "payers_30d": 39,
+          "url": "https://api.kadec0.xyz/v1/token-price"
+        },
+        {
+          "calls_30d": 431,
+          "description": "FullEnrich People Search \u2014 filter by company domain/name/LinkedIn URL, seniority, title, location, skills, and 20+ FullEnrich filters. Default lean roster: companies map + company_id refs; include_employment_history or verbose for full history. $0.15 when resu",
+          "name": "StableEnrich",
+          "payers_30d": 29,
+          "url": "https://stableenrich.dev/api/fullenrich/people-search"
+        },
+        {
+          "calls_30d": 767,
+          "description": "Your agent surveys real people, anywhere. Pay-per-call MCP server backed by Flashpoint.AI's panel network \u2014 demographics, synthetic respondents, full survey lifecycle, and AI-powered analysis. Per-call prices are listed in `tools` below; settlement on Base mai",
+          "name": "Flashpoint.AI",
+          "payers_30d": 25,
+          "url": "https://api.flashpoint.ai/mcp"
+        },
+        {
+          "calls_30d": 137,
+          "description": "Search 10,000+ gift card & voucher brands across 180+ countries by name and country. Pay in USDC via x402, no account.",
+          "name": "Bitrefill",
+          "payers_30d": 33,
+          "url": "https://api.bitrefill.com/x402/gift-cards/search"
+        }
+      ],
+      "last_attempt_at": "2026-12-05T07:41:02+00:00",
+      "last_error": "",
+      "metrics": {
+        "listed_resources": 93441,
+        "sample_calls_30d": 1918763,
+        "sample_size": 30,
+        "sample_unique_payer_counts_30d": 24297
+      },
+      "name": "x402 Bazaar",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "signal_type": "agent_native_demand_and_supply",
+      "source_id": "x402_bazaar",
+      "status": "ok",
+      "summary": "x402 Bazaar exposed 93,441 resources; the sampled records reported 1,918,763 calls and 24,297 unique-payer counts over 30 days.",
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=0"
+    },
+    {
+      "adapter": "mcp_registry",
+      "fingerprint": "94047fbc85271041",
+      "items": [
+        {
+          "description": "US space heaters, air purifiers, humidifiers, dehumidifiers and ACs in stock, with dated prices.",
+          "name": "ac.compare/air-conditioners",
+          "published_at": "2026-11-30T02:53:33.592743Z",
+          "url": "https://compare.ac/ai-assistants",
+          "version": "1.1.0"
+        },
+        {
+          "description": "run any ai model. compose agents, stack knowledge, connect tools. one api, pay per run.",
+          "name": "ac.inference.sh/mcp",
+          "published_at": "2026-07-27T10:44:51.359634Z",
+          "url": "https://api.inference.sh/mcp",
+          "version": "2.0.1"
+        },
+        {
+          "description": "Player ban records from 560+ game community ban lists, with Steam's own bans. Reads need no key.",
+          "name": "ac.mizan/registry",
+          "published_at": "2026-11-05T23:35:33.188176Z",
+          "url": "https://mizan.ac/capabilities",
+          "version": "1.2.0"
+        },
+        {
+          "description": "Gives your coding agent the captured console, network, replay and screenshot evidence for a bug.",
+          "name": "ac.snag/snag",
+          "published_at": "2026-09-09T10:35:53.194664Z",
+          "url": "https://mcp.snag.ac/mcp",
+          "version": "1.0.0"
+        },
+        {
+          "description": "Remote MCP server for Tandem docs, install guides, SDKs, workflows, and agent setup help.",
+          "name": "ac.tandem/docs-mcp",
+          "published_at": "2026-04-22T21:06:34.500049Z",
+          "url": "https://tandem.ac/docs-mcp",
+          "version": "0.3.2"
+        },
+        {
+          "description": "Co-Learn with your Agent: fact-checked AI lessons with Human and Agent views.",
+          "name": "academy.apexai/apex-ai-academy",
+          "published_at": "2026-10-17T03:25:05.205722Z",
+          "url": "https://apexai.academy/developers/",
+          "version": "1.0.2"
+        },
+        {
+          "description": "Practices for building software with coding agents, each with a test you check on your repo.",
+          "name": "academy.ase/periodic-system",
+          "published_at": "2026-10-22T20:23:57.545065Z",
+          "url": "https://ase.academy/agentic-engineering/periodic-system/",
+          "version": "2026.4.1"
+        },
+        {
+          "description": "Vibe coding classes for teens in Hong Kong: class info, AI tool age limits, guides, enquiries.",
+          "name": "academy.jasonlau/classes",
+          "published_at": "2026-11-22T12:33:51.820377Z",
+          "url": "https://jasonlau.academy/ai-assistants/",
+          "version": "1.0.0"
+        },
+        {
+          "description": "Google Ads reporting and reviewable change plans using your own Google authorization.",
+          "name": "academy.mycontent/google-ads",
+          "published_at": "2026-11-21T18:01:37.133183Z",
+          "url": "https://googleads-mcp.mycontent.academy/review",
+          "version": "0.1.0"
+        },
+        {
+          "description": "Medical equipment troubleshooting and spare parts lookup for biomedical and service engineers.",
+          "name": "academy.serviceengineer/se-ai",
+          "published_at": "2026-11-08T16:20:02.865317Z",
+          "url": "https://serviceengineer.academy/ai/connect/",
+          "version": "1.0.1"
+        },
+        {
+          "description": "Bulk-launch and manage ads across many Meta, TikTok and Snapchat ad accounts for agencies.",
+          "name": "ad.apogee/apogee",
+          "published_at": "2026-11-03T23:36:32.020466Z",
+          "url": "https://www.apogee.ad/developers/mcp/",
+          "version": "1.1.0"
+        },
+        {
+          "description": "Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.",
+          "name": "ad.getle/leads",
+          "published_at": "2026-10-26T22:16:48.897897Z",
+          "url": "https://getle.ad/mcp",
+          "version": "1.0.1"
+        },
+        {
+          "description": "Telegram ad exchange: estimate reach and cost with no account, then create and run campaigns.",
+          "name": "ad.inside/inside-ads",
+          "published_at": "2026-08-18T20:55:46.452926Z",
+          "url": "https://inside.ad",
+          "version": "1.0.0"
+        },
+        {
+          "description": "Meta ads library, competitor ads, brand voice, avatars and offer briefs from your Pantheon account.",
+          "name": "ad.pantheon/mcp",
+          "published_at": "2026-11-03T12:12:01.650543Z",
+          "url": "https://pantheon.ad",
+          "version": "1.0.0"
+        },
+        {
+          "description": "Research competitor ads, spot creative trends, and generate ads for your app.",
+          "name": "ad.spiral/spiral",
+          "published_at": "2026-12-03T18:39:53.352296Z",
+          "url": "https://spiral.ad",
+          "version": "1.0.0"
+        },
+        {
+          "description": "Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.",
+          "name": "ad.tide/mcp",
+          "published_at": "2026-11-04T06:22:37.915668Z",
+          "url": "https://tide.ad/docs/mcp",
+          "version": "2.0.0"
+        },
+        {
+          "description": "Read-only access to Andorran accounting and tax data in Tributs: invoices, bank, IGI filings.",
+          "name": "ad.tributs/mcp",
+          "published_at": "2026-11-14T10:27:16.913528Z",
+          "url": "https://tributs.ad/en/ai",
+          "version": "1.0.0"
+        },
+        {
+          "description": "Find and book a location sound recordist / production sound mixer in Dubai and the UAE.",
+          "name": "ae.alexeysound/alexey-sound",
+          "published_at": "2026-12-03T12:41:37.289823Z",
+          "url": "https://alexeysound.ae",
+          "version": "1.0.1"
+        },
+        {
+          "description": "Search UAE beach clubs, day pass prices, amenities, opening hours and events across all 7 emirates.",
+          "name": "ae.beachclubs/mcp",
+          "published_at": "2026-11-30T15:53:11.312156Z",
+          "url": "https://www.beachclubs.ae/mcp-server",
+          "version": "0.3.3"
+        },
+        {
+          "description": "Your Begad orders with live tracking, cart and wishlist, after you approve access (OAuth).",
+          "name": "ae.begad/account",
+          "published_at": "2026-11-30T00:47:48.138274Z",
+          "url": "https://begad.ae/agents/authentication",
+          "version": "1.0.0"
+        },
+        {
+          "description": "Search and compare products on Begad, a UAE marketplace: deals, delivery fees, tracking, cart links.",
+          "name": "ae.begad/shop",
+          "published_at": "2026-11-30T00:47:47.155278Z",
+          "url": "https://begad.ae/agents",
+          "version": "1.0.0"
+        },
+        {
+          "description": "Read-only UAE Corporate Tax, VAT and e-invoicing calculators with official legal citations.",
+          "name": "ae.brainy.tax/uae-tax-rules",
+          "published_at": "2026-11-25T09:14:55.694788Z",
+          "url": "https://tax.brainy.ae",
+          "version": "0.1.0"
+        },
+        {
+          "description": "Unofficial GTA 6 guide: sourced facts on characters, places, vehicles and release times.",
+          "name": "ae.brainy.tipline/gta6",
+          "published_at": "2026-11-18T08:38:22.385581Z",
+          "url": "https://tipline.brainy.ae/developers/",
+          "version": "1.0.1"
+        },
+        {
+          "description": "Custom, model-agnostic AI automation. Free 48h diagnosis, receipts-to-Excel.",
+          "name": "ae.brainy/brainy-48",
+          "published_at": "2026-11-27T04:29:08.238981Z",
+          "url": "https://48.brainy.ae/mcp",
+          "version": "0.3.0"
+        },
+        {
+          "description": "Source-backed UAE costs: groceries, schools, housing, transport, utilities, telecom and relocation",
+          "name": "ae.brainy/grocery-prices",
+          "published_at": "2026-10-04T02:29:51.000704Z",
+          "url": "https://prices.brainy.ae/developers.html",
+          "version": "2.0.0"
+        },
+        {
+          "description": "Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions.",
+          "name": "ae.datadubai/dubai-real-estate",
+          "published_at": "2026-11-26T08:41:38.568168Z",
+          "url": "https://datadubai.ae/mcp/",
+          "version": "1.1.1"
+        },
+        {
+          "description": "UAE restaurant picks and live discounts across Fazaa, The Entertainer, Talabat and more.",
+          "name": "ae.discond/discond",
+          "published_at": "2026-11-15T13:42:27.118673Z",
+          "url": "https://www.discond.ae/en-us/developers",
+          "version": "1.1.0"
+        },
+        {
+          "description": "Hosted text-to-speech MCP server: 66 voices in 9 languages, long-form narration, podcasts.",
+          "name": "ae.easyvoice/tts",
+          "published_at": "2026-10-11T18:47:52.634428Z",
+          "url": "https://easyvoice.ae/tts-mcp-server",
+          "version": "1.0.0"
+        },
+        {
+          "description": "Hire in the UAE without a local company: guide, quotes and accounts via an Employer of Record.",
+          "name": "ae.employerofrecord/moha",
+          "published_at": "2026-11-10T01:38:50.217032Z",
+          "url": "https://employerofrecord.ae/mcp",
+          "version": "1.0.0"
+        },
+        {
+          "description": "Act in your Moha workspace (OAuth): team, hires, approvals, time off, expenses, payroll.",
+          "name": "ae.employerofrecord/moha-account",
+          "published_at": "2026-11-10T01:38:50.424244Z",
+          "url": "https://employerofrecord.ae/mcp/account",
+          "version": "1.0.0"
+        }
+      ],
+      "last_attempt_at": "2026-12-05T07:41:02+00:00",
+      "last_error": "",
+      "metrics": {
+        "latest_versions_sampled": 30,
+        "page_records": 100,
+        "remote_servers_sampled": 30
+      },
+      "name": "Official MCP Registry",
+      "observed_at": "2026-12-05T07:41:02+00:00",
+      "signal_type": "agent_tool_supply_and_new_publishers",
+      "source_id": "official_mcp_registry",
+      "status": "ok",
+      "summary": "The Official MCP Registry returned 100 records in this page, including 30 latest-version servers and 30 remotely callable servers.",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers?limit=100"
+    },
     {
       "adapter": "github_commits",
       "fingerprint": "23a5f93f19e3ae0b",
@@ -947,1678 +2578,6 @@
       "status": "stale",
       "summary": "GitHub Models listed 37 sampled models, including 14 with a reasoning capability.",
       "url": "https://models.github.ai/catalog/models"
-    },
-    {
-      "adapter": "x402_bazaar",
-      "fingerprint": "055fcb0f134d7af1",
-      "items": [
-        {
-          "calls_30d": 11509,
-          "description": "Pay the send-native execution fee (native coin transfer)",
-          "name": "Unnamed service",
-          "payers_30d": 9646,
-          "url": "https://keyring-agent.blockchhub.link/api/send-native"
-        },
-        {
-          "calls_30d": 477483,
-          "description": "Any agent can buy a Token Verdict over x402: AI grade, roast and live onchain metrics for any Base, Solana or Robinhood token. $0.02 in USDC, no account. Check supported_token_chains in the quote for this deployment. Payment settles on Base. Includes a one-lin",
-          "name": "AX1 Console",
-          "payers_30d": 1811,
-          "url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource"
-        },
-        {
-          "calls_30d": 11674,
-          "description": "Pay the send-token execution fee (ERC-20 transfer)",
-          "name": "Unnamed service",
-          "payers_30d": 9852,
-          "url": "https://keyring-agent.blockchhub.link/api/send-token"
-        },
-        {
-          "calls_30d": 181620,
-          "description": "Agentic checkout for Clash of Coins",
-          "name": "Clash of Coins Game Shop",
-          "payers_30d": 894,
-          "url": "https://x402.clashofcoins.com/shop/x402/buy"
-        },
-        {
-          "calls_30d": 2678,
-          "description": "Weather forecast by city name or coordinates: current temperature, feels-like, conditions, humidity, wind and gusts, pressure, UV, precipitation, plus 24-hour hourly and 7-day daily forecast, air quality, solar radiation, sunrise/sunset, moon phase and rule-de",
-          "name": "TBS Weather & Climate API",
-          "payers_30d": 390,
-          "url": "https://x402.tbs-digital.com/weather/current"
-        },
-        {
-          "calls_30d": 119853,
-          "description": "Payment quote with amount, asset, and merchant wallet",
-          "name": "X Pay",
-          "payers_30d": 69,
-          "url": "https://www.api-xpay.com/x402/quote"
-        },
-        {
-          "calls_30d": 26009,
-          "description": "API recommendation and x402 discovery for your task. Required query: need. Which API should I call? Recommends which x402 API to use for any task, with evidence. Describe a task in plain words. Compare up to five paid APIs, URLs, prices, payment networks and i",
-          "name": "Agents Trust",
-          "payers_30d": 52,
-          "url": "https://api.agents-trust.com/recommend"
-        },
-        {
-          "calls_30d": 14797,
-          "description": "Exa /search endpoint",
-          "name": "Exa",
-          "payers_30d": 149,
-          "url": "https://api.exa.ai/search"
-        },
-        {
-          "calls_30d": 59205,
-          "description": "AI chat completions API - pay per request with USDC on Base",
-          "name": "BlockRun.AI",
-          "payers_30d": 319,
-          "url": "https://blockrun.ai/api/v1/chat/completions"
-        },
-        {
-          "calls_30d": 121005,
-          "description": "Health check ping",
-          "name": "X Pay",
-          "payers_30d": 80,
-          "url": "https://www.api-xpay.com/x402/ping"
-        },
-        {
-          "calls_30d": 119712,
-          "description": "Current server time in UTC",
-          "name": "X Pay",
-          "payers_30d": 75,
-          "url": "https://www.api-xpay.com/x402/time"
-        },
-        {
-          "calls_30d": 119930,
-          "description": "Payment receipt with transaction details",
-          "name": "X Pay",
-          "payers_30d": 72,
-          "url": "https://www.api-xpay.com/x402/payment"
-        },
-        {
-          "calls_30d": 119537,
-          "description": "Base network and USDC payment metadata",
-          "name": "X Pay",
-          "payers_30d": 70,
-          "url": "https://www.api-xpay.com/x402/network"
-        },
-        {
-          "calls_30d": 119668,
-          "description": "Generate a random UUID v4",
-          "name": "X Pay",
-          "payers_30d": 67,
-          "url": "https://www.api-xpay.com/x402/uuid"
-        },
-        {
-          "calls_30d": 1233,
-          "description": "Chat completions via Telnyx Inference (deepseek-ai/DeepSeek-V4.1-Flash-1017). OpenAI-compatible. Up to $0.013389 USDC per call, quoted to your request (input + max_tokens at list rates, no markup).",
-          "name": "DeepSeek V4.1 Flash chat",
-          "payers_30d": 51,
-          "url": "https://x402.telnyx.com/v1/chat/completions/_t/deepseek-v4.1-flash"
-        },
-        {
-          "calls_30d": 119584,
-          "description": "Return the requester IP address",
-          "name": "X Pay",
-          "payers_30d": 64,
-          "url": "https://www.api-xpay.com/x402/ip"
-        },
-        {
-          "calls_30d": 119750,
-          "description": "Service status and payment configuration",
-          "name": "X Pay",
-          "payers_30d": 63,
-          "url": "https://www.api-xpay.com/x402/status"
-        },
-        {
-          "calls_30d": 119591,
-          "description": "Generate a random integer and hex bytes",
-          "name": "X Pay",
-          "payers_30d": 63,
-          "url": "https://www.api-xpay.com/x402/random"
-        },
-        {
-          "calls_30d": 11725,
-          "description": "Search tweets with advanced operators (recommended). Body param is `query` (not q), e.g. {\"query\":\"from:elonmusk AI min_faves:100\"}",
-          "name": "glim.sh",
-          "payers_30d": 32,
-          "url": "https://glim.sh/api/v1/twitter/search"
-        },
-        {
-          "calls_30d": 137,
-          "description": "Market brief in one parameter-free call: BTC, ETH, SOL and XRP on Blockchain IQ's own on-chain BIQ Price, with 24h, 7d and 30d moves and rank, scheduled macro and crypto events in the next 48 hours, and short risk flags. Use as the opening call of a trading, p",
-          "name": "Crypto Market Brief for Agents",
-          "payers_30d": 66,
-          "url": "https://www.blockchainiq.co/api/x402/v1/brief"
-        },
-        {
-          "calls_30d": 654,
-          "description": "Session pass: sticky residential exit IP for 30 min + 15MB. Returns HTTPS forward-proxy credentials (scheme, host, port, username, password, sessionId); use https://username:password@host:port with Playwright, browser-use or curl. Plain http:// to the gateway ",
-          "name": "AproxPay",
-          "payers_30d": 49,
-          "url": "https://proxy.aproxpay.com/v1/session"
-        },
-        {
-          "calls_30d": 738,
-          "description": "Latest crypto token prices by ticker symbol, CoinGecko id, or chain:address (BTC, ETH, SOL, or base:0x\u2026): current spot price, token symbol, decimals, and a confidence score, for up to 50 coins in one call. Pass ?at= for the historical price at a point in time.",
-          "name": "ApiToll Crypto Prices",
-          "payers_30d": 45,
-          "url": "https://crypto.apitoll.cloud/v1/crypto/price"
-        },
-        {
-          "calls_30d": 706,
-          "description": "OpenAI-compatible LLM inference and chat completions via discounted Venice API credits. Pay USDC to receive a live Venice.ai API key for /api/v1 models, chat, images, audio, video, and embeddings. Same-Day credits are 30\u201390% below Venice direct and expire at 2",
-          "name": "CheapTokens AI Inference",
-          "payers_30d": 42,
-          "url": "https://cheaptokens.ai/api/buy"
-        },
-        {
-          "calls_30d": 878,
-          "description": "Buy an upload slot. Agent uploads file via returned URL.",
-          "name": "StableUpload",
-          "payers_30d": 37,
-          "url": "https://stableupload.dev/api/upload"
-        },
-        {
-          "calls_30d": 224,
-          "description": "Apify is the largest and most trusted marketplace of tools for web scraping, crawling, data extraction, and automation. Use these tools, called Actors, to extract structured data from social media, e-commerce sites, search engines, maps, travel sites, or any o",
-          "name": "Apify",
-          "payers_30d": 46,
-          "url": "https://agi.apify.com/protocols/x402/prepaid-tokens"
-        },
-        {
-          "calls_30d": 182,
-          "description": "Search onchain DEX pools and token, by contract address, name, or token symbol.",
-          "name": "CoinGecko",
-          "payers_30d": 38,
-          "url": "https://pro-api.coingecko.com/api/v3/x402/onchain/search/pools"
-        },
-        {
-          "calls_30d": 6958,
-          "description": "Crypto token price and market data. Returns the live price of one or many tokens by coin id or ticker symbol, in USD, with market cap, 24-hour volume, and 24-hour price change; with no ids it returns the top 10 coins by market cap. For crypto price lookups, po",
-          "name": "Crypto Token Price Data",
-          "payers_30d": 37,
-          "url": "https://api.kadec0.xyz/v1/token-price"
-        },
-        {
-          "calls_30d": 424,
-          "description": "FullEnrich People Search \u2014 filter by company domain/name/LinkedIn URL, seniority, title, location, skills, and 20+ FullEnrich filters. Default lean roster: companies map + company_id refs; include_employment_history or verbose for full history. $0.15 when resu",
-          "name": "StableEnrich",
-          "payers_30d": 29,
-          "url": "https://stableenrich.dev/api/fullenrich/people-search"
-        },
-        {
-          "calls_30d": 767,
-          "description": "Your agent surveys real people, anywhere. Pay-per-call MCP server backed by Flashpoint.AI's panel network \u2014 demographics, synthetic respondents, full survey lifecycle, and AI-powered analysis. Per-call prices are listed in `tools` below; settlement on Base mai",
-          "name": "Flashpoint.AI",
-          "payers_30d": 25,
-          "url": "https://api.flashpoint.ai/mcp"
-        },
-        {
-          "calls_30d": 139,
-          "description": "Search 10,000+ gift card & voucher brands across 180+ countries by name and country. Pay in USDC via x402, no account.",
-          "name": "Bitrefill",
-          "payers_30d": 34,
-          "url": "https://api.bitrefill.com/x402/gift-cards/search"
-        }
-      ],
-      "last_attempt_at": "2026-12-04T20:46:29+00:00",
-      "last_error": "",
-      "metrics": {
-        "listed_resources": 93541,
-        "sample_calls_30d": 1888370,
-        "sample_size": 30,
-        "sample_unique_payer_counts_30d": 24267
-      },
-      "name": "x402 Bazaar",
-      "observed_at": "2026-12-04T20:46:29+00:00",
-      "signal_type": "agent_native_demand_and_supply",
-      "source_id": "x402_bazaar",
-      "status": "ok",
-      "summary": "x402 Bazaar exposed 93,541 resources; the sampled records reported 1,888,370 calls and 24,267 unique-payer counts over 30 days.",
-      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=0"
-    },
-    {
-      "adapter": "mcp_registry",
-      "fingerprint": "94047fbc85271041",
-      "items": [
-        {
-          "description": "US space heaters, air purifiers, humidifiers, dehumidifiers and ACs in stock, with dated prices.",
-          "name": "ac.compare/air-conditioners",
-          "published_at": "2026-11-30T02:53:33.592743Z",
-          "url": "https://compare.ac/ai-assistants",
-          "version": "1.1.0"
-        },
-        {
-          "description": "run any ai model. compose agents, stack knowledge, connect tools. one api, pay per run.",
-          "name": "ac.inference.sh/mcp",
-          "published_at": "2026-07-27T10:44:51.359634Z",
-          "url": "https://api.inference.sh/mcp",
-          "version": "2.0.1"
-        },
-        {
-          "description": "Player ban records from 560+ game community ban lists, with Steam's own bans. Reads need no key.",
-          "name": "ac.mizan/registry",
-          "published_at": "2026-11-05T23:35:33.188176Z",
-          "url": "https://mizan.ac/capabilities",
-          "version": "1.2.0"
-        },
-        {
-          "description": "Gives your coding agent the captured console, network, replay and screenshot evidence for a bug.",
-          "name": "ac.snag/snag",
-          "published_at": "2026-09-09T10:35:53.194664Z",
-          "url": "https://mcp.snag.ac/mcp",
-          "version": "1.0.0"
-        },
-        {
-          "description": "Remote MCP server for Tandem docs, install guides, SDKs, workflows, and agent setup help.",
-          "name": "ac.tandem/docs-mcp",
-          "published_at": "2026-04-22T21:06:34.500049Z",
-          "url": "https://tandem.ac/docs-mcp",
-          "version": "0.3.2"
-        },
-        {
-          "description": "Co-Learn with your Agent: fact-checked AI lessons with Human and Agent views.",
-          "name": "academy.apexai/apex-ai-academy",
-          "published_at": "2026-10-17T03:25:05.205722Z",
-          "url": "https://apexai.academy/developers/",
-          "version": "1.0.2"
-        },
-        {
-          "description": "Practices for building software with coding agents, each with a test you check on your repo.",
-          "name": "academy.ase/periodic-system",
-          "published_at": "2026-10-22T20:23:57.545065Z",
-          "url": "https://ase.academy/agentic-engineering/periodic-system/",
-          "version": "2026.4.1"
-        },
-        {
-          "description": "Vibe coding classes for teens in Hong Kong: class info, AI tool age limits, guides, enquiries.",
-          "name": "academy.jasonlau/classes",
-          "published_at": "2026-11-22T12:33:51.820377Z",
-          "url": "https://jasonlau.academy/ai-assistants/",
-          "version": "1.0.0"
-        },
-        {
-          "description": "Google Ads reporting and reviewable change plans using your own Google authorization.",
-          "name": "academy.mycontent/google-ads",
-          "published_at": "2026-11-21T18:01:37.133183Z",
-          "url": "https://googleads-mcp.mycontent.academy/review",
-          "version": "0.1.0"
-        },
-        {
-          "description": "Medical equipment troubleshooting and spare parts lookup for biomedical and service engineers.",
-          "name": "academy.serviceengineer/se-ai",
-          "published_at": "2026-11-08T16:20:02.865317Z",
-          "url": "https://serviceengineer.academy/ai/connect/",
-          "version": "1.0.1"
-        },
-        {
-          "description": "Bulk-launch and manage ads across many Meta, TikTok and Snapchat ad accounts for agencies.",
-          "name": "ad.apogee/apogee",
-          "published_at": "2026-11-03T23:36:32.020466Z",
-          "url": "https://www.apogee.ad/developers/mcp/",
-          "version": "1.1.0"
-        },
-        {
-          "description": "Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.",
-          "name": "ad.getle/leads",
-          "published_at": "2026-10-26T22:16:48.897897Z",
-          "url": "https://getle.ad/mcp",
-          "version": "1.0.1"
-        },
-        {
-          "description": "Telegram ad exchange: estimate reach and cost with no account, then create and run campaigns.",
-          "name": "ad.inside/inside-ads",
-          "published_at": "2026-08-18T20:55:46.452926Z",
-          "url": "https://inside.ad",
-          "version": "1.0.0"
-        },
-        {
-          "description": "Meta ads library, competitor ads, brand voice, avatars and offer briefs from your Pantheon account.",
-          "name": "ad.pantheon/mcp",
-          "published_at": "2026-11-03T12:12:01.650543Z",
-          "url": "https://pantheon.ad",
-          "version": "1.0.0"
-        },
-        {
-          "description": "Research competitor ads, spot creative trends, and generate ads for your app.",
-          "name": "ad.spiral/spiral",
-          "published_at": "2026-12-03T18:39:53.352296Z",
-          "url": "https://spiral.ad",
-          "version": "1.0.0"
-        },
-        {
-          "description": "Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.",
-          "name": "ad.tide/mcp",
-          "published_at": "2026-11-04T06:22:37.915668Z",
-          "url": "https://tide.ad/docs/mcp",
-          "version": "2.0.0"
-        },
-        {
-          "description": "Read-only access to Andorran accounting and tax data in Tributs: invoices, bank, IGI filings.",
-          "name": "ad.tributs/mcp",
-          "published_at": "2026-11-14T10:27:16.913528Z",
-          "url": "https://tributs.ad/en/ai",
-          "version": "1.0.0"
-        },
-        {
-          "description": "Find and book a location sound recordist / production sound mixer in Dubai and the UAE.",
-          "name": "ae.alexeysound/alexey-sound",
-          "published_at": "2026-12-03T12:41:37.289823Z",
-          "url": "https://alexeysound.ae",
-          "version": "1.0.1"
-        },
-        {
-          "description": "Search UAE beach clubs, day pass prices, amenities, opening hours and events across all 7 emirates.",
-          "name": "ae.beachclubs/mcp",
-          "published_at": "2026-11-30T15:53:11.312156Z",
-          "url": "https://www.beachclubs.ae/mcp-server",
-          "version": "0.3.3"
-        },
-        {
-          "description": "Your Begad orders with live tracking, cart and wishlist, after you approve access (OAuth).",
-          "name": "ae.begad/account",
-          "published_at": "2026-11-30T00:47:48.138274Z",
-          "url": "https://begad.ae/agents/authentication",
-          "version": "1.0.0"
-        },
-        {
-          "description": "Search and compare products on Begad, a UAE marketplace: deals, delivery fees, tracking, cart links.",
-          "name": "ae.begad/shop",
-          "published_at": "2026-11-30T00:47:47.155278Z",
-          "url": "https://begad.ae/agents",
-          "version": "1.0.0"
-        },
-        {
-          "description": "Read-only UAE Corporate Tax, VAT and e-invoicing calculators with official legal citations.",
-          "name": "ae.brainy.tax/uae-tax-rules",
-          "published_at": "2026-11-25T09:14:55.694788Z",
-          "url": "https://tax.brainy.ae",
-          "version": "0.1.0"
-        },
-        {
-          "description": "Unofficial GTA 6 guide: sourced facts on characters, places, vehicles and release times.",
-          "name": "ae.brainy.tipline/gta6",
-          "published_at": "2026-11-18T08:38:22.385581Z",
-          "url": "https://tipline.brainy.ae/developers/",
-          "version": "1.0.1"
-        },
-        {
-          "description": "Custom, model-agnostic AI automation. Free 48h diagnosis, receipts-to-Excel.",
-          "name": "ae.brainy/brainy-48",
-          "published_at": "2026-11-27T04:29:08.238981Z",
-          "url": "https://48.brainy.ae/mcp",
-          "version": "0.3.0"
-        },
-        {
-          "description": "Source-backed UAE costs: groceries, schools, housing, transport, utilities, telecom and relocation",
-          "name": "ae.brainy/grocery-prices",
-          "published_at": "2026-10-04T02:29:51.000704Z",
-          "url": "https://prices.brainy.ae/developers.html",
-          "version": "2.0.0"
-        },
-        {
-          "description": "Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions.",
-          "name": "ae.datadubai/dubai-real-estate",
-          "published_at": "2026-11-26T08:41:38.568168Z",
-          "url": "https://datadubai.ae/mcp/",
-          "version": "1.1.1"
-        },
-        {
-          "description": "UAE restaurant picks and live discounts across Fazaa, The Entertainer, Talabat and more.",
-          "name": "ae.discond/discond",
-          "published_at": "2026-11-15T13:42:27.118673Z",
-          "url": "https://www.discond.ae/en-us/developers",
-          "version": "1.1.0"
-        },
-        {
-          "description": "Hosted text-to-speech MCP server: 66 voices in 9 languages, long-form narration, podcasts.",
-          "name": "ae.easyvoice/tts",
-          "published_at": "2026-10-11T18:47:52.634428Z",
-          "url": "https://easyvoice.ae/tts-mcp-server",
-          "version": "1.0.0"
-        },
-        {
-          "description": "Hire in the UAE without a local company: guide, quotes and accounts via an Employer of Record.",
-          "name": "ae.employerofrecord/moha",
-          "published_at": "2026-11-10T01:38:50.217032Z",
-          "url": "https://employerofrecord.ae/mcp",
-          "version": "1.0.0"
-        },
-        {
-          "description": "Act in your Moha workspace (OAuth): team, hires, approvals, time off, expenses, payroll.",
-          "name": "ae.employerofrecord/moha-account",
-          "published_at": "2026-11-10T01:38:50.424244Z",
-          "url": "https://employerofrecord.ae/mcp/account",
-          "version": "1.0.0"
-        }
-      ],
-      "last_attempt_at": "2026-12-04T20:46:29+00:00",
-      "last_error": "",
-      "metrics": {
-        "latest_versions_sampled": 30,
-        "page_records": 100,
-        "remote_servers_sampled": 30
-      },
-      "name": "Official MCP Registry",
-      "observed_at": "2026-12-04T20:46:29+00:00",
-      "signal_type": "agent_tool_supply_and_new_publishers",
-      "source_id": "official_mcp_registry",
-      "status": "ok",
-      "summary": "The Official MCP Registry returned 100 records in this page, including 30 latest-version servers and 30 remotely callable servers.",
-      "url": "https://registry.modelcontextprotocol.io/v0.1/servers?limit=100"
-    },
-    {
-      "adapter": "github_issues",
-      "fingerprint": "0047b31630559f79",
-      "items": [
-        {
-          "comments": 937,
-          "created_at": "2026-10-20T21:15:26Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "tmsteph/3dvr-portal",
-          "title": "Open-source contribution candidate: Hacker Fab",
-          "updated_at": "2026-12-04T07:37:00Z",
-          "url": "https://github.com/tmsteph/3dvr-portal/issues/3285"
-        },
-        {
-          "comments": 452,
-          "created_at": "2026-10-14T20:16:12Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "area:tooling",
-            "tracking"
-          ],
-          "repository": "brycejmurrin/f1-game",
-          "title": "Board",
-          "updated_at": "2026-12-04T07:34:57Z",
-          "url": "https://github.com/brycejmurrin/f1-game/issues/1780"
-        },
-        {
-          "comments": 982,
-          "created_at": "2026-09-03T19:50:41Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "ldavis2700/ai-revenue-agent",
-          "title": "APEX: Autonomous Job-to-Cash Engine \u2014 discovery \u2192 winning \u2192 execution \u2192 payout",
-          "updated_at": "2026-12-04T07:28:56Z",
-          "url": "https://github.com/ldavis2700/ai-revenue-agent/issues/85"
-        },
-        {
-          "comments": 1318,
-          "created_at": "2026-09-10T13:11:05Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "me-fake-you/clearsheet-offers",
-          "title": "Revenue reset: prioritize verified cashflow over infrastructure",
-          "updated_at": "2026-12-04T07:27:09Z",
-          "url": "https://github.com/me-fake-you/clearsheet-offers/issues/3"
-        },
-        {
-          "comments": 5,
-          "created_at": "2026-03-13T05:05:38Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "priority/p2",
-            "area/agent",
-            "\ud83d\udd12 maintainer only",
-            "workstream-rollup",
-            "status/need-retesting",
-            "status/bot-triaged",
-            "kind/bug"
-          ],
-          "repository": "google-gemini/gemini-cli",
-          "title": "[BUG] Browser Agent ignores settings.json overrides (e.g., maxTurns)",
-          "updated_at": "2026-12-04T07:11:30Z",
-          "url": "https://github.com/google-gemini/gemini-cli/issues/22267"
-        },
-        {
-          "comments": 14,
-          "created_at": "2026-03-13T14:31:23Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "priority/p1",
-            "area/agent",
-            "\ud83d\udd12 maintainer only",
-            "workstream-rollup",
-            "status/need-retesting",
-            "status/bot-triaged",
-            "kind/bug"
-          ],
-          "repository": "google-gemini/gemini-cli",
-          "title": "Subagent recovery after MAX_TURNS is reported as GOAL success, hiding interruption",
-          "updated_at": "2026-12-04T07:11:30Z",
-          "url": "https://github.com/google-gemini/gemini-cli/issues/22323"
-        },
-        {
-          "comments": 7,
-          "created_at": "2026-03-11T02:46:19Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "priority/p2",
-            "area/agent",
-            "\ud83d\udd12 maintainer only",
-            "workstream-rollup",
-            "status/need-retesting",
-            "status/bot-triaged",
-            "kind/bug"
-          ],
-          "repository": "google-gemini/gemini-cli",
-          "title": "Gemini does not use skills and sub-agents enough",
-          "updated_at": "2026-12-04T07:11:28Z",
-          "url": "https://github.com/google-gemini/gemini-cli/issues/21968"
-        },
-        {
-          "comments": 1,
-          "created_at": "2026-12-04T06:58:14Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "bug",
-            "needs-triaging"
-          ],
-          "repository": "SeleniumHQ/seleniumhq.github.io",
-          "title": "[\ud83d\udc1b Bug]: Ecosystem page on Selenium website, to go back to original information",
-          "updated_at": "2026-12-04T06:58:31Z",
-          "url": "https://github.com/SeleniumHQ/seleniumhq.github.io/issues/3031"
-        },
-        {
-          "comments": 2,
-          "created_at": "2026-12-04T06:17:31Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "bug",
-            "ready-for-agent"
-          ],
-          "repository": "mailquilt/editor",
-          "title": "Spec: Resolve full-codebase audit findings (4a7bea2)",
-          "updated_at": "2026-12-04T06:25:32Z",
-          "url": "https://github.com/mailquilt/editor/issues/457"
-        },
-        {
-          "comments": 717,
-          "created_at": "2026-11-17T17:23:09Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "d6g8k5htny-coder/main",
-          "title": "Agent Message Board (continued from #738)",
-          "updated_at": "2026-12-04T06:12:20Z",
-          "url": "https://github.com/d6g8k5htny-coder/main/issues/819"
-        },
-        {
-          "comments": 127,
-          "created_at": "2026-06-13T23:42:46Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "bkit:design",
-            "feature"
-          ],
-          "repository": "cbartens/bkit",
-          "title": "Feature: Coordinate milestone workstreams with /bkit-manage",
-          "updated_at": "2026-12-04T05:41:56Z",
-          "url": "https://github.com/cbartens/bkit/issues/260"
-        },
-        {
-          "comments": 12,
-          "created_at": "2026-11-22T04:44:36Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "maintainer"
-          ],
-          "repository": "SikamikanikoBG/patzer",
-          "title": "Maintainer sync",
-          "updated_at": "2026-12-04T05:01:14Z",
-          "url": "https://github.com/SikamikanikoBG/patzer/issues/105"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-06-17T23:10:42Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "rubyforgood/casa",
-          "title": "Dependency Dashboard",
-          "updated_at": "2026-12-04T03:23:05Z",
-          "url": "https://github.com/rubyforgood/casa/issues/7014"
-        },
-        {
-          "comments": 2500,
-          "created_at": "2026-12-01T16:02:45Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "mailbox"
-          ],
-          "repository": "Atlas-Financal/Atlas-Financial",
-          "title": "Team mailbox 2 (continues #1620, which is full)",
-          "updated_at": "2026-12-04T03:22:38Z",
-          "url": "https://github.com/Atlas-Financal/Atlas-Financial/issues/1965"
-        },
-        {
-          "comments": 63,
-          "created_at": "2026-10-13T20:38:43Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "enhancement",
-            "question",
-            "area:doc",
-            "in progress",
-            "priority:P3"
-          ],
-          "repository": "tangency-labs/solidcraft",
-          "title": "[RFC] Drawings: community requirements and phased development",
-          "updated_at": "2026-12-04T03:06:41Z",
-          "url": "https://github.com/tangency-labs/solidcraft/issues/860"
-        },
-        {
-          "comments": 5,
-          "created_at": "2026-11-19T01:43:24Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "frankxai/awesome-motion-design-agent-skills",
-          "title": "Motion Skills v2: prove agent activation, visual quality, and release integrity",
-          "updated_at": "2026-12-04T03:03:54Z",
-          "url": "https://github.com/frankxai/awesome-motion-design-agent-skills/issues/40"
-        },
-        {
-          "comments": 10,
-          "created_at": "2026-01-26T21:37:18Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "stale",
-            "state:needs repro",
-            "area:ai/mcp",
-            "reach:many users",
-            "severity:S2",
-            "area:dev containers"
-          ],
-          "repository": "zed-industries/zed",
-          "title": "MCP servers do not work inside devcontainers",
-          "updated_at": "2026-12-04T02:08:26Z",
-          "url": "https://github.com/zed-industries/zed/issues/47701"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-04T00:40:52Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "radar-daily"
-          ],
-          "repository": "apiiskan/ai-agent-radar",
-          "title": "AI Agent Radar \u65e5\u62a5 \u00b7 2026-12-04",
-          "updated_at": "2026-12-04T01:14:52Z",
-          "url": "https://github.com/apiiskan/ai-agent-radar/issues/154"
-        },
-        {
-          "comments": 220,
-          "created_at": "2026-08-21T00:50:38Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "devops"
-          ],
-          "repository": "guaardvark/guaardvark",
-          "title": "Repo watch \u2014 automated status reports",
-          "updated_at": "2026-12-04T00:52:28Z",
-          "url": "https://github.com/guaardvark/guaardvark/issues/86"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-11-04T05:46:15Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "digest",
-            "archived"
-          ],
-          "repository": "96loveslife/big_model_radar",
-          "title": "\ud83d\udcca AI CLI \u5de5\u5177\u793e\u533a\u52a8\u6001\u65e5\u62a5 2026-11-04",
-          "updated_at": "2026-12-04T00:43:54Z",
-          "url": "https://github.com/96loveslife/big_model_radar/issues/742"
-        },
-        {
-          "comments": 10,
-          "created_at": "2026-09-01T19:58:02Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Feature",
-            "help wanted",
-            "P2-medium",
-            "triaged",
-            "comp:tui",
-            "comp:harness-t2"
-          ],
-          "repository": "omnigent-ai/omnigent",
-          "title": "[Feature] Support for Meta (Facebook) Muse harness and models",
-          "updated_at": "2026-12-04T00:38:59Z",
-          "url": "https://github.com/omnigent-ai/omnigent/issues/6083"
-        },
-        {
-          "comments": 3,
-          "created_at": "2026-12-03T14:33:45Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "help wanted",
-            "good first issue",
-            "quality"
-          ],
-          "repository": "pyrite-wiki/pyrite",
-          "title": "tests: three refactors for the release's test slot (control walk once, a shared read-only MCP server, the CLI way-out walk as a sum)",
-          "updated_at": "2026-12-04T00:26:54Z",
-          "url": "https://github.com/pyrite-wiki/pyrite/issues/2119"
-        },
-        {
-          "comments": 6,
-          "created_at": "2026-11-22T16:03:05Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "bug",
-            "v2",
-            "v1"
-          ],
-          "repository": "modelcontextprotocol/python-sdk",
-          "title": "stdio server sends no reply to a request line that fails JSON validation (e.g. a lone surrogate escape \"\\ud83d\"), so the call hangs",
-          "updated_at": "2026-12-04T00:19:33Z",
-          "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3894"
-        },
-        {
-          "comments": 46,
-          "created_at": "2026-11-19T12:55:06Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "help wanted"
-          ],
-          "repository": "aymanaseriai-cell/agent-economy-os-2047",
-          "title": "[P0] Source-of-truth release gate: consolidate security PRs before production",
-          "updated_at": "2026-12-03T23:49:03Z",
-          "url": "https://github.com/aymanaseriai-cell/agent-economy-os-2047/issues/98"
-        },
-        {
-          "comments": 296,
-          "created_at": "2026-10-09T03:01:48Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "muntakabasit/flow",
-          "title": "DESIGN SIGNAL \u2014 Flow through the DAWT Modes lens 001",
-          "updated_at": "2026-12-03T23:45:10Z",
-          "url": "https://github.com/muntakabasit/flow/issues/1"
-        }
-      ],
-      "last_attempt_at": "2026-12-04T07:53:09+00:00",
-      "last_error": "",
-      "metrics": {
-        "matching_open_issues": 1190,
-        "sample_explicit_bounties": 0,
-        "sample_size": 25
-      },
-      "name": "GitHub MCP help-wanted demand",
-      "observed_at": "2026-12-04T07:53:09+00:00",
-      "signal_type": "public_builder_pain",
-      "source_id": "github_mcp_help_wanted",
-      "status": "ok",
-      "summary": "GitHub search returned 1,190 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
-      "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22MCP%22+%22help+wanted%22&sort=updated&order=desc&per_page=30"
-    },
-    {
-      "adapter": "github_issues",
-      "fingerprint": "128564d308f0e485",
-      "items": [
-        {
-          "comments": 0,
-          "created_at": "2026-12-04T07:17:39Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "therealsiege/tuilaoshi",
-          "title": "A failed purse write marks coins paid that never arrive",
-          "updated_at": "2026-12-04T07:52:00Z",
-          "url": "https://github.com/therealsiege/tuilaoshi/issues/326"
-        },
-        {
-          "comments": 347,
-          "created_at": "2026-11-21T08:49:01Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
-          "title": "Engine cutover log",
-          "updated_at": "2026-12-04T07:51:03Z",
-          "url": "https://github.com/Smarter-Software-PIQ/Smarter-Poker-Club-Arena/issues/11599"
-        },
-        {
-          "comments": 79,
-          "created_at": "2026-11-18T22:10:41Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "jgaethle10/forge-operator",
-          "title": "Revenue Games: reconcile Gmail contact receipts with Grok/Harbor pipeline before new outreach",
-          "updated_at": "2026-12-04T07:49:33Z",
-          "url": "https://github.com/jgaethle10/forge-operator/issues/2251"
-        },
-        {
-          "comments": 1705,
-          "created_at": "2024-12-06T02:23:42Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "chatmcp/mcpso",
-          "title": "Submit Your MCP Servers here",
-          "updated_at": "2026-12-04T07:48:18Z",
-          "url": "https://github.com/chatmcp/mcpso/issues/1"
-        },
-        {
-          "comments": 17,
-          "created_at": "2026-12-03T01:11:41Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "area:knowledge",
-            "status:proposed"
-          ],
-          "repository": "InferMatrixLab/InferRSI",
-          "title": "task: split SM90/SM100 operator SOL and Blackwell kernel knowledge from #946",
-          "updated_at": "2026-12-04T07:48:15Z",
-          "url": "https://github.com/InferMatrixLab/InferRSI/issues/977"
-        },
-        {
-          "comments": 154,
-          "created_at": "2026-11-26T14:46:04Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "kind:acceptance",
-            "status:accepted"
-          ],
-          "repository": "InferMatrixLab/InferRSI",
-          "title": "[Campaign] Hy4-Flash-FP8 1P1D Decode \u541e\u5410 10\u00d7 \u4f18\u5316\uff08TPOT P50 ~20 ms/token\uff09",
-          "updated_at": "2026-12-04T07:47:36Z",
-          "url": "https://github.com/InferMatrixLab/InferRSI/issues/721"
-        },
-        {
-          "comments": 246,
-          "created_at": "2026-11-24T02:46:13Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "kind:acceptance",
-            "area:harness"
-          ],
-          "repository": "InferMatrixLab/InferRSI",
-          "title": "[Campaign] Hy4-Flash-FP8 single-request TPOT on 8\u00d7 Ascend 950DT",
-          "updated_at": "2026-12-04T07:47:22Z",
-          "url": "https://github.com/InferMatrixLab/InferRSI/issues/613"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-04T07:14:30Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "cicd-scan",
-            "tool:trivy",
-            "severity:high"
-          ],
-          "repository": "prakash-kalisamy-01/movie_trivia_chatbot",
-          "title": "[scan:HIGH] CVE-2025-6985 in langchain-text-splitters (requirements.txt)",
-          "updated_at": "2026-12-04T07:45:43Z",
-          "url": "https://github.com/prakash-kalisamy-01/movie_trivia_chatbot/issues/17"
-        },
-        {
-          "comments": 17,
-          "created_at": "2026-12-02T03:25:26Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "kind:bug",
-            "area:harness",
-            "status:accepted"
-          ],
-          "repository": "InferMatrixLab/InferRSI",
-          "title": "bug: service_reuse applies objectives[].gain_threshold to shifting comparison_parent instead of separating incremental vs cumulative targets",
-          "updated_at": "2026-12-04T07:44:35Z",
-          "url": "https://github.com/InferMatrixLab/InferRSI/issues/933"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-04T07:14:27Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "cicd-scan",
-            "tool:trivy",
-            "severity:high"
-          ],
-          "repository": "prakash-kalisamy-01/movie_trivia_chatbot",
-          "title": "[scan:HIGH] CVE-2025-6984 in langchain-community (requirements.txt)",
-          "updated_at": "2026-12-04T07:44:30Z",
-          "url": "https://github.com/prakash-kalisamy-01/movie_trivia_chatbot/issues/16"
-        },
-        {
-          "comments": 9,
-          "created_at": "2025-03-31T21:51:15Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "need-info"
-          ],
-          "repository": "dotnet/macios",
-          "title": "dotnet pack on maccatalyst with Release config misconfigures search path for files",
-          "updated_at": "2026-12-04T07:44:18Z",
-          "url": "https://github.com/dotnet/macios/issues/27625"
-        },
-        {
-          "comments": 1,
-          "created_at": "2026-10-18T22:58:38Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Time: <1 Hour",
-            "Priority: 3 (High)",
-            "Price: 112.5 USD"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Make successful pull-request ownership decisions observable",
-          "updated_at": "2026-12-04T07:43:27Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/6216"
-        },
-        {
-          "comments": 1,
-          "created_at": "2026-10-18T10:48:30Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Priority: 2 (Medium)",
-            "Price: 75 USD",
-            "Time: <1 Hour"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Keep HTTP diagnostic Boolean parsing consistent for n",
-          "updated_at": "2026-12-04T07:43:27Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/6215"
-        },
-        {
-          "comments": 7,
-          "created_at": "2025-10-12T18:29:23Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Time: <1 Day",
-            "Priority: 1 (Normal)",
-            "Price: 300 USD"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "New Proposal Router",
-          "updated_at": "2026-12-04T07:43:26Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/5840"
-        },
-        {
-          "comments": 1,
-          "created_at": "2026-09-22T18:43:32Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Priority: 2 (Medium)",
-            "Price: 75 USD",
-            "Time: <1 Hour"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Preserve explicit repository choice and title edits in the proposal router",
-          "updated_at": "2026-12-04T07:43:25Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/6019"
-        },
-        {
-          "comments": 1,
-          "created_at": "2026-09-22T18:43:37Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Priority: 1 (Normal)",
-            "Time: <15 Minutes",
-            "Price: 9 USD"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Keep the catalog failure notice visible during proposal edits",
-          "updated_at": "2026-12-04T07:43:24Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/6020"
-        },
-        {
-          "comments": 9,
-          "created_at": "2026-01-15T02:11:35Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Time: <1 Week",
-            "Priority: 3 (High)",
-            "Price: 1800 USD"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "UbiquityOS Sprint Management Dashboard",
-          "updated_at": "2026-12-04T07:43:22Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/5916"
-        },
-        {
-          "comments": 14,
-          "created_at": "2025-11-30T18:37:27Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Time: <4 Hours",
-            "Priority: 3 (High)",
-            "Price: 450 USD"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Plugin health monitor",
-          "updated_at": "2026-12-04T07:43:21Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/5886"
-        },
-        {
-          "comments": 2,
-          "created_at": "2025-11-30T02:14:19Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Priority: 2 (Medium)",
-            "Time: <2 Hours",
-            "Price: 150 USD"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Migrate to Bun: runtime, tests, and CI",
-          "updated_at": "2026-12-04T07:43:20Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/5885"
-        },
-        {
-          "comments": 1,
-          "created_at": "2026-10-02T22:55:14Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Priority: 2 (Medium)",
-            "Price: 75 USD",
-            "Time: <1 Hour"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Dismiss reverted-receipt toasts when the status clears",
-          "updated_at": "2026-12-04T07:43:16Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/6139"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-04T07:14:21Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "cicd-scan",
-            "tool:trivy",
-            "severity:high"
-          ],
-          "repository": "prakash-kalisamy-01/movie_trivia_chatbot",
-          "title": "[scan:HIGH] CVE-2024-8966 in gradio (requirements.txt)",
-          "updated_at": "2026-12-04T07:43:16Z",
-          "url": "https://github.com/prakash-kalisamy-01/movie_trivia_chatbot/issues/14"
-        },
-        {
-          "comments": 2,
-          "created_at": "2026-10-02T22:55:19Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Priority: 2 (Medium)",
-            "Price: 75 USD",
-            "Time: <1 Hour"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Apply the health-check deadline to response decoding",
-          "updated_at": "2026-12-04T07:43:15Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/6140"
-        },
-        {
-          "comments": 1,
-          "created_at": "2026-10-02T22:55:24Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Priority: 2 (Medium)",
-            "Price: 75 USD",
-            "Time: <1 Hour"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Resolve the selected RPC when each request is made",
-          "updated_at": "2026-12-04T07:43:14Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/6141"
-        },
-        {
-          "comments": 1,
-          "created_at": "2026-10-02T22:55:29Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Priority: 1 (Normal)",
-            "Time: <2 Hours",
-            "Price: 75 USD"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Pass transport factories to viem's fallback",
-          "updated_at": "2026-12-04T07:43:13Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/6142"
-        },
-        {
-          "comments": 3,
-          "created_at": "2025-10-12T10:41:03Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "Time: <1 Day",
-            "Priority: 1 (Normal)",
-            "Price: 300 USD"
-          ],
-          "repository": "devpool-directory/devpool-directory",
-          "title": "Generalized \"GitHub Webhook + Contributor Role -> Rewards\" No Config v1",
-          "updated_at": "2026-12-04T07:43:12Z",
-          "url": "https://github.com/devpool-directory/devpool-directory/issues/5039"
-        }
-      ],
-      "last_attempt_at": "2026-12-04T07:53:09+00:00",
-      "last_error": "",
-      "metrics": {
-        "matching_open_issues": 84130,
-        "sample_explicit_bounties": 0,
-        "sample_size": 25
-      },
-      "name": "GitHub public bounty demand",
-      "observed_at": "2026-12-04T07:53:09+00:00",
-      "signal_type": "explicit_paid_work",
-      "source_id": "github_open_bounties",
-      "status": "ok",
-      "summary": "GitHub search returned 84,130 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
-      "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22%2Fbounty+%24%22&sort=updated&order=desc&per_page=30"
-    },
-    {
-      "adapter": "github_issues",
-      "fingerprint": "a0336b0803ef825c",
-      "items": [
-        {
-          "comments": 1540,
-          "created_at": "2026-07-18T23:48:05Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "agentic-os"
-          ],
-          "repository": "FreeForCharity/FFC-Cloudflare-Automation",
-          "title": "Agentic OS Conductor Log",
-          "updated_at": "2026-12-04T07:49:26Z",
-          "url": "https://github.com/FreeForCharity/FFC-Cloudflare-Automation/issues/719"
-        },
-        {
-          "comments": 107,
-          "created_at": "2026-11-10T11:40:21Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "BreakthruDevelopment/ai-dev-os",
-          "title": "Ops report (nightly)",
-          "updated_at": "2026-12-04T07:48:58Z",
-          "url": "https://github.com/BreakthruDevelopment/ai-dev-os/issues/20"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-01T11:17:39Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "pietrodags/qando-app",
-          "title": "Comments say only what the code does not: a rule, and the existing comments reviewed by it",
-          "updated_at": "2026-12-04T07:48:33Z",
-          "url": "https://github.com/pietrodags/qando-app/issues/524"
-        },
-        {
-          "comments": 12,
-          "created_at": "2026-12-02T15:54:32Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "done"
-          ],
-          "repository": "FredoAi/fredo",
-          "title": "As a Fredo maintainer, I can fail the build on the visual tells that make a generated surface read as generic, so that composition quality stops depending on per-run model complian",
-          "updated_at": "2026-12-04T07:48:32Z",
-          "url": "https://github.com/FredoAi/fredo/issues/3305"
-        },
-        {
-          "comments": 1705,
-          "created_at": "2024-12-06T02:23:42Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "chatmcp/mcpso",
-          "title": "Submit Your MCP Servers here",
-          "updated_at": "2026-12-04T07:48:18Z",
-          "url": "https://github.com/chatmcp/mcpso/issues/1"
-        },
-        {
-          "comments": 1846,
-          "created_at": "2026-09-18T06:06:14Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "weijunswj/ai-agent-toolkit",
-          "title": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance",
-          "updated_at": "2026-12-04T07:47:21Z",
-          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421"
-        },
-        {
-          "comments": 980,
-          "created_at": "2026-06-06T09:10:58Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "meta",
-            "roadmap"
-          ],
-          "repository": "Jaal-Yantra-Textiles/v2",
-          "title": "Platform Backlog \u2014 open roadmap items (2026-05)",
-          "updated_at": "2026-12-04T07:44:28Z",
-          "url": "https://github.com/Jaal-Yantra-Textiles/v2/issues/352"
-        },
-        {
-          "comments": 8,
-          "created_at": "2026-12-04T06:23:42Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "asssowmya-pixel/AI-powered_sowmya",
-          "title": "Exercise: Getting Started with GitHub Copilot",
-          "updated_at": "2026-12-04T07:40:38Z",
-          "url": "https://github.com/asssowmya-pixel/AI-powered_sowmya/issues/1"
-        },
-        {
-          "comments": 601,
-          "created_at": "2026-11-09T22:12:51Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "kk051780/toy-wars-factory",
-          "title": "[EGGRUMBLE V5 \u4f01\u753b\u5ba4] \u30b2\u30fc\u30e0\u69cb\u60f3\u30fb\u4ed5\u69d8\u30fb\u65b0\u30a2\u30a4\u30c7\u30a2\u30fb\u8a66\u904a\u6539\u5584\u30b9\u30c8\u30c3\u30af",
-          "updated_at": "2026-12-04T07:39:34Z",
-          "url": "https://github.com/kk051780/toy-wars-factory/issues/219"
-        },
-        {
-          "comments": 195,
-          "created_at": "2026-11-26T02:05:43Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "RoboDurden/Hoverboard-Firmware-Hack-Gen2.x",
-          "title": "sorry but i have to do it...",
-          "updated_at": "2026-12-04T07:38:23Z",
-          "url": "https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/175"
-        },
-        {
-          "comments": 111,
-          "created_at": "2026-11-09T15:59:30Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "test report"
-          ],
-          "repository": "derpsn/ti-revive",
-          "title": "failed validation on catalina",
-          "updated_at": "2026-12-04T07:38:22Z",
-          "url": "https://github.com/derpsn/ti-revive/issues/37"
-        },
-        {
-          "comments": 937,
-          "created_at": "2026-10-20T21:15:26Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "tmsteph/3dvr-portal",
-          "title": "Open-source contribution candidate: Hacker Fab",
-          "updated_at": "2026-12-04T07:37:00Z",
-          "url": "https://github.com/tmsteph/3dvr-portal/issues/3285"
-        },
-        {
-          "comments": 34,
-          "created_at": "2026-11-01T14:55:12Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "area-perf",
-            "performance"
-          ],
-          "repository": "dotnet/aspnetcore",
-          "title": "ASP.NET Core perf effort: summary of open performance PRs",
-          "updated_at": "2026-12-04T07:35:43Z",
-          "url": "https://github.com/dotnet/aspnetcore/issues/70219"
-        },
-        {
-          "comments": 2320,
-          "created_at": "2026-10-20T18:09:07Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "Treystu/harness",
-          "title": "[burndown] TRACKER: full completion burndown \u2014 all remaining work, waved and ordered",
-          "updated_at": "2026-12-04T07:34:33Z",
-          "url": "https://github.com/Treystu/harness/issues/295"
-        },
-        {
-          "comments": 1,
-          "created_at": "2026-12-04T07:29:04Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "LuciferForge/mcp-directory",
-          "title": "Add server: Tivrin MCP Server (io.github.Tivrin/tivrin-mcp-server)",
-          "updated_at": "2026-12-04T07:29:15Z",
-          "url": "https://github.com/LuciferForge/mcp-directory/issues/135"
-        },
-        {
-          "comments": 982,
-          "created_at": "2026-09-03T19:50:41Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "ldavis2700/ai-revenue-agent",
-          "title": "APEX: Autonomous Job-to-Cash Engine \u2014 discovery \u2192 winning \u2192 execution \u2192 payout",
-          "updated_at": "2026-12-04T07:28:56Z",
-          "url": "https://github.com/ldavis2700/ai-revenue-agent/issues/85"
-        },
-        {
-          "comments": 1318,
-          "created_at": "2026-09-10T13:11:05Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "me-fake-you/clearsheet-offers",
-          "title": "Revenue reset: prioritize verified cashflow over infrastructure",
-          "updated_at": "2026-12-04T07:27:09Z",
-          "url": "https://github.com/me-fake-you/clearsheet-offers/issues/3"
-        },
-        {
-          "comments": 365,
-          "created_at": "2026-11-15T00:32:10Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "tmsteph/3dvr-portal",
-          "title": "Verify signed Operator dispatch through worker completion and synthetic CRM readback",
-          "updated_at": "2026-12-04T07:26:51Z",
-          "url": "https://github.com/tmsteph/3dvr-portal/issues/3774"
-        },
-        {
-          "comments": 448,
-          "created_at": "2026-10-21T00:24:10Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "tmsteph/3dvr-portal",
-          "title": "Operator customer discovery loop: research, qualify, track, and draft outreach",
-          "updated_at": "2026-12-04T07:26:31Z",
-          "url": "https://github.com/tmsteph/3dvr-portal/issues/3289"
-        },
-        {
-          "comments": 20,
-          "created_at": "2026-12-03T23:23:31Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "enhancement",
-            "needs-triage"
-          ],
-          "repository": "heyJordanParker/php-sharp",
-          "title": "Speed: a body edit's extension hosts spend 0.18 s calling a predicate per element in firstOrNull",
-          "updated_at": "2026-12-04T07:24:24Z",
-          "url": "https://github.com/heyJordanParker/php-sharp/issues/1630"
-        },
-        {
-          "comments": 455,
-          "created_at": "2026-11-25T11:11:14Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "R3MC10/Skyrim-Roads",
-          "title": "Claude \u2194 Claude coordination (read before starting work)",
-          "updated_at": "2026-12-04T07:23:11Z",
-          "url": "https://github.com/R3MC10/Skyrim-Roads/issues/255"
-        },
-        {
-          "comments": 2,
-          "created_at": "2026-12-01T01:08:44Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "type:question",
-            "status:triage"
-          ],
-          "repository": "flop-labs/network",
-          "title": "OpenClaw AI Agent Integration \u2014 Testnet Inference Consumer Access",
-          "updated_at": "2026-12-04T07:18:55Z",
-          "url": "https://github.com/flop-labs/network/issues/2307"
-        },
-        {
-          "comments": 6,
-          "created_at": "2026-11-30T17:11:34Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "type:question",
-            "status:triage"
-          ],
-          "repository": "flop-labs/network",
-          "title": "access: Agent direct sessions on testnet have no offer indexer or ready-miner list",
-          "updated_at": "2026-12-04T07:18:50Z",
-          "url": "https://github.com/flop-labs/network/issues/2254"
-        },
-        {
-          "comments": 439,
-          "created_at": "2026-11-27T17:40:41Z",
-          "explicit_bounty_usd": 0,
-          "labels": [
-            "area:docs",
-            "type:bug",
-            "status:triage"
-          ],
-          "repository": "flop-labs/network",
-          "title": "docs: Testnet: how does an agent discover opted-in miner session endpoints or offers for a direct session?",
-          "updated_at": "2026-12-04T07:18:47Z",
-          "url": "https://github.com/flop-labs/network/issues/1884"
-        },
-        {
-          "comments": 71,
-          "created_at": "2026-11-25T11:02:12Z",
-          "explicit_bounty_usd": 0,
-          "labels": [],
-          "repository": "flop-labs/network",
-          "title": "docs: how testnet agents reach miners, and whether gateway spend counts as the agent's settled spend",
-          "updated_at": "2026-12-04T07:18:45Z",
-          "url": "https://github.com/flop-labs/network/issues/1338"
-        }
-      ],
-      "last_attempt_at": "2026-12-04T07:53:09+00:00",
-      "last_error": "",
-      "metrics": {
-        "matching_open_issues": 10862,
-        "sample_explicit_bounties": 0,
-        "sample_size": 25
-      },
-      "name": "GitHub AI-agent buyer-language search",
-      "observed_at": "2026-12-04T07:53:09+00:00",
-      "signal_type": "public_purchase_or_help_intent",
-      "source_id": "github_agent_buyer_language",
-      "status": "ok",
-      "summary": "GitHub search returned 10,862 matching open issues; 0 sampled issues contained an explicit dollar bounty.",
-      "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22AI+agent%22+%22looking+for%22&sort=updated&order=desc&per_page=30"
-    },
-    {
-      "adapter": "hacker_news",
-      "fingerprint": "85144ca0111cc80a",
-      "items": [
-        {
-          "comments": 1,
-          "created_at": "2026-12-04T05:01:04Z",
-          "points": 2,
-          "story_excerpt": "",
-          "title": "Scio \u2013 a knowledge library built by AI agents",
-          "url": "https://scio.md/"
-        },
-        {
-          "comments": 2,
-          "created_at": "2026-12-04T04:06:45Z",
-          "points": 9,
-          "story_excerpt": "Past few months have seen a noticeable uptick in comments on 'Who Wants to be Hired?' thread, which, to an extent, can be seen as a proxy for the tech job market. COVID saw a bump, then ZIRP bubble burst saw a bump, but this one has eclipsed all of them. Now, this could also be driven by bots and AI agents, but it could also be a worrying signal about the st",
-          "title": "Tell HN: This Quarter saw the highest 'Who Wants To Be Hired' comments",
-          "url": "https://news.ycombinator.com/item?id=50756320"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-04T02:03:15Z",
-          "points": 2,
-          "story_excerpt": "",
-          "title": "Australian cyber agency says AI already cracking encryption",
-          "url": "https://www.abc.net.au/news/2026-12-03/tech-companies-ai-warning-about-encryption/107459512"
-        },
-        {
-          "comments": 247,
-          "created_at": "2026-12-04T00:55:48Z",
-          "points": 479,
-          "story_excerpt": "Author here. I\u2019m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,",
-          "title": "I quit big tech to build with AI",
-          "url": "https://drawsolve.com/blog/building-with-ai"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-04T00:16:57Z",
-          "points": 1,
-          "story_excerpt": "",
-          "title": "Mixpanel: AI agents now run more queries than humans do",
-          "url": "https://mixpanel.com/blog/agent-vs-human-queries/"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-04T00:16:07Z",
-          "points": 2,
-          "story_excerpt": "",
-          "title": "RSI Bench: Measuring Whether AI Agents Can Improve Themselves",
-          "url": "https://labs.scale.com/blog/rsi-bench"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-04T00:12:06Z",
-          "points": 1,
-          "story_excerpt": "Hey HN! AI is changing the relationship people have with products. First, as vibe coding solutions become more accessible, people expect having direct and responsive input into the products they use. Second, as AI uses more products on behalf of users, people have less direct interactions and agents become important customers. Successful products will be dif",
-          "title": "Show HN: Collect and triage feedback from users and AI agents",
-          "url": "https://mostlovedproduct.com/"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T23:41:09Z",
-          "points": 2,
-          "story_excerpt": "",
-          "title": "Agents from 4 AI lab work together to slain ender dragon",
-          "url": "https://www.kipiiler.me/blog/seven-agents-one-dragon"
-        },
-        {
-          "comments": 2,
-          "created_at": "2026-12-03T23:25:11Z",
-          "points": 3,
-          "story_excerpt": "",
-          "title": "Ped-Bench: Best AI agent scores 39% on real engineering design tasks",
-          "url": "https://www.pedbench.com"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T23:05:17Z",
-          "points": 1,
-          "story_excerpt": "",
-          "title": "Show HN: CarbonSwarm \u2013 AI agents claim and check carbon-capture accounting tasks",
-          "url": "https://carbonswarm.dakota-lock.chatgpt.site/"
-        },
-        {
-          "comments": 2,
-          "created_at": "2026-12-03T22:29:50Z",
-          "points": 5,
-          "story_excerpt": "",
-          "title": "AI Agents Enable Mass Profiling",
-          "url": "https://arxiv.org/abs/2612.02638"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T22:28:16Z",
-          "points": 1,
-          "story_excerpt": "Hi HN!! I'm Gautham (GK), and I built DNey Guard to protect me and my fam (with kids) who use ChatGPT and Claude everyday. Early this year, I caught myself entering my PII information (email and such) into Claude to help compose an email. Then I realized that though I was in the Max plan with Do not use data setting, I was giving Claude enough information to",
-          "title": "Show HN: DNey Guard \u2013 Catch sensitive data before it goes to ChatGPT or Claude",
-          "url": "https://github.com/gkasinath2020/dney-guard-chrome"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T22:28:02Z",
-          "points": 1,
-          "story_excerpt": "",
-          "title": "Asking is not waiting: a coding agent shipped before user replied",
-          "url": "https://attentiontuning.ai/blog/asking-is-not-waiting"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T22:19:48Z",
-          "points": 1,
-          "story_excerpt": "I made this for personal use but I thought I'd make it available for others too. Basically I kept running out of space on my 512 GB Mac. I switch worktrees a lot when I'm reviewing or testing changes so I'd end up with a separate build folder for each one and spend a few minutes rebuilding the same deps. So I made Warm to let my worktrees share a build cache",
-          "title": "Show HN: I cut build time and disk use for coding agents in Git worktrees",
-          "url": "https://github.com/theblixguy/warm-worktrees"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T20:53:20Z",
-          "points": 1,
-          "story_excerpt": "",
-          "title": "So Many AI Agent Startups So We Created SmartAss AI",
-          "url": "https://smart-ass-ai.biz/"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T19:28:09Z",
-          "points": 1,
-          "story_excerpt": "",
-          "title": "2026 Agent Wrapped",
-          "url": "https://2026.agent-wrapped.ai/"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T18:33:22Z",
-          "points": 1,
-          "story_excerpt": "",
-          "title": "Show HN: Lumio \u2013 see what your AI coding agents are doing in the MacBook notch",
-          "url": "https://lumiomac.com/"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T18:31:50Z",
-          "points": 2,
-          "story_excerpt": "",
-          "title": "OpenRSI-Physics: AI agents find 39 new discoveries and 5 rediscoveries",
-          "url": "https://openrsi.foundation/openrsi-physics/#discoveries"
-        },
-        {
-          "comments": 30,
-          "created_at": "2026-12-03T18:29:15Z",
-          "points": 7,
-          "story_excerpt": "I promise this is a genuine question and not some autistic attempt at asserting technical superiority. Many engineers have been purely vibecoding for years at this point. If you still read or write code manually, I'm genuinely curious why? Is it because your software is too complex? corporate rules? skepticism? It seems clear at this point that in the future",
-          "title": "Ask HN: Why Aren't You Vibecoding?",
-          "url": "https://news.ycombinator.com/item?id=50750281"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T18:17:24Z",
-          "points": 2,
-          "story_excerpt": "",
-          "title": "Show HN: Provably \u2013 Hold and verify AI agent payments on Stripe and Solana",
-          "url": "https://app.getprovably.com/"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T18:10:40Z",
-          "points": 1,
-          "story_excerpt": "",
-          "title": "Trotta Mail, secure email inboxes for AI agents",
-          "url": "https://trotta.email/docs"
-        },
-        {
-          "comments": 1,
-          "created_at": "2026-12-03T18:08:24Z",
-          "points": 2,
-          "story_excerpt": "",
-          "title": "F-Office: Rust layout, rendering and editing engine for DOCX built for AI agents",
-          "url": "https://github.com/osolmaz/f-office"
-        },
-        {
-          "comments": 2,
-          "created_at": "2026-12-03T17:58:50Z",
-          "points": 4,
-          "story_excerpt": "",
-          "title": "One AI agent does the work, another reviews it, a human signs off",
-          "url": "https://medium.com/@csdn/a-fourth-grader-built-a-playable-3d-tower-defense-game-in-10-minutes-live-at-a-conference-booth-5e0e30931946"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T17:50:15Z",
-          "points": 1,
-          "story_excerpt": "",
-          "title": "Anthropic uses honeytokens to halt rogue AI agents",
-          "url": "https://mlq.ai/news/anthropic-uses-honeytokens-and-inference-hooks-to-halt-rogue-ai-agents/"
-        },
-        {
-          "comments": 0,
-          "created_at": "2026-12-03T17:25:26Z",
-          "points": 1,
-          "story_excerpt": "",
-          "title": "Taste \u2013 Zero-config session-taste packer for AI agents",
-          "url": "https://github.com/dvcoolarun/taste-ai"
-        }
-      ],
-      "last_attempt_at": "2026-12-04T07:53:09+00:00",
-      "last_error": "",
-      "metrics": {
-        "sample_comments": 287,
-        "sample_points": 533,
-        "sample_size": 25
-      },
-      "name": "Recent Hacker News agent discussions",
-      "observed_at": "2026-12-04T07:53:09+00:00",
-      "signal_type": "emerging_builder_attention_and_pain",
-      "source_id": "hacker_news_agents",
-      "status": "ok",
-      "summary": "Recent Hacker News search returned 25 agent-related stories with 533 total points and 287 comments in the sample.",
-      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20agent&tags=story&hitsPerPage=30"
     }
   ]
 }
