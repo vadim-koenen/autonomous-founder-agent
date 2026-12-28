@@ -56,25 +56,3 @@ jobs:
             git commit -m "chore: run bounded founder cycle [skip ci]"
             git push
           fi
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload the exact operated state
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: .
-
-  deploy:
-    needs: operate
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy operated state to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4

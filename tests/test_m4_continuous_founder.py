@@ -610,14 +610,14 @@ class M4ContinuousFounderTest(unittest.TestCase):
                 manifest["current_portfolio"][0]["payment_status"],
             )
 
-    def test_workflow_runs_six_hour_model_cycle_and_direct_pages_deploy(self):
+    def test_workflow_runs_six_hour_model_cycle_without_pages_deploy(self):
         workflow = (ROOT / ".github" / "workflows" / "revenue-operator.yml").read_text(encoding="utf-8")
 
         self.assertIn('cron: "17 */6 * * *"', workflow)
         self.assertIn("models: read", workflow)
         self.assertIn("issues: write", workflow)
         self.assertIn("scripts/run_continuous_founder.py", workflow)
-        self.assertIn("actions/deploy-pages@v4", workflow)
+        self.assertNotIn("actions/deploy-pages", workflow)
         self.assertIn("if [ -d site/opportunities ]; then", workflow)
         self.assertNotIn("secrets.", workflow)
 

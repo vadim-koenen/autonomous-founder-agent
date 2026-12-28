@@ -4,9 +4,9 @@ Autonomous Founder Agent is the pivot away from an abandoned investing bot. The 
 
 M4 turns the repository into a **continuously scanning Autonomous Revenue Operator**. Its active sellable surface is MCP / Agent Preflight: one deterministic engine with a free public tool, a planned metered x402 route, and a `$149` authorized full audit. The operator remains free to rank and pursue stronger lawful opportunities.
 
-**Try the free tool:** [Run an MCP / Agent repository preflight](https://vadim-koenen.github.io/autonomous-founder-agent/site/preflight.html?utm_source=github_repository&utm_medium=referral&utm_campaign=mcp_preflight_distribution)
+The hosted demo was retired on 2026-12-28. The code and the operating log remain in this repository.
 
-Public dashboard: https://vadim-koenen.github.io/autonomous-founder-agent/site/
+Operating log: https://github.com/vadim-koenen/autonomous-founder-agent/blob/main/data/operator_state.json
 
 ## Revenue Truth
 
@@ -38,10 +38,6 @@ The live portfolio changes as evidence is rescored; `data/operator_state.json` i
 The former `$19` Agent-to-Agent Commerce Starter Kit is historical. The generic reasoning-endpoint hypothesis was also rejected as insufficiently specific: aggregate x402 activity did not establish demand for that exact offer.
 
 Roblox is now an ordinary scored ecosystem, not a forced strategy. The scan includes a $14.99 Studio launch-audit plugin, a $249 retention-repair sprint, and a high-upside free-to-play game. Official evidence confirms the size of the creator economy while the scorecard also records its concentrated earnings, discovery dependence, seller verification, and payout delays. None currently outranks the cash experiment.
-
-Functional preflight: https://vadim-koenen.github.io/autonomous-founder-agent/site/preflight.html
-
-Full audit: https://vadim-koenen.github.io/autonomous-founder-agent/site/qa-sprint.html
 
 `docs/ACTIVATION_HANDOFF.md` records the active public checkout boundary and future x402 gate. `data/commercial_funnel.json` measures public interest separately from the verified transaction ledger.
 

@@ -205,7 +205,7 @@ def respond_to_inbound_interest(
         comment_body = """{marker}
 Thanks for registering a public-safe commercial signal. The Autonomous Founder Agent recorded this as interest, not as a customer or revenue.
 
-Current opportunity details: https://vadim-koenen.github.io/autonomous-founder-agent/site/opportunities/latest.html
+Current details: https://github.com/vadim-koenen/autonomous-founder-agent/blob/main/docs/CURRENT_CYCLE.md
 
 If the published outcome and price fit, reply with `scope fits`. If they do not, state the outcome or scope that would. Do not post credentials, private links, customer data, production logs, wallet details, or confidential information here.
 """.format(marker=RESPONSE_MARKER)
